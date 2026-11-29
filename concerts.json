@@ -1,18 +1,6 @@
 {
- "updated": "2026-11-28T12:56:09+00:00",
+ "updated": "2026-11-29T13:18:41+00:00",
  "events": [
-  {
-   "date": "2026-11-28",
-   "time": "",
-   "city": "Milano",
-   "venue": "Blue Note Milano",
-   "artists": [
-    "Jazzanova",
-    "Wayne Snow"
-   ],
-   "url": "https://www.songkick.com/concerts/43346565-jazzanova-at-blue-note-milano?utm_medium=organic&utm_source=microformat",
-   "country": "DE"
-  },
   {
    "date": "2026-12-03",
    "time": "21:00",
@@ -80,6 +68,19 @@
    ],
    "url": "https://www.songkick.com/concerts/43413690-soiuz-at-arci-bellezza?utm_medium=organic&utm_source=microformat",
    "country": ""
+  },
+  {
+   "date": "2027-02-25",
+   "time": "21:00",
+   "city": "Milano",
+   "venue": "Magazzini Generali",
+   "artists": [
+    "Nouvelle Vague",
+    "Mélanie Pain",
+    "Phoebe Killdeer"
+   ],
+   "url": "https://www.songkick.com/concerts/43471842-nouvelle-vague-at-magazzini-generali?utm_medium=organic&utm_source=microformat",
+   "country": "FR"
   },
   {
    "date": "2027-03-24",

@@ -455,6 +455,10 @@
 "country": "",
 "jazz": false
 },
+"etta": {
+"country": "",
+"jazz": false
+},
 "etta + loste + varlene | milano music week 2026": {
 "country": "",
 "jazz": false
@@ -639,6 +643,10 @@
 "country": "",
 "jazz": false
 },
+"gutalax": {
+"country": "CZ",
+"jazz": false
+},
 "hans zimmer": {
 "country": "US",
 "jazz": false
@@ -684,6 +692,10 @@
 "jazz": false
 },
 "hudson freeman": {
+"country": "",
+"jazz": false
+},
+"hugo russo": {
 "country": "",
 "jazz": false
 },
@@ -741,6 +753,10 @@
 },
 "italian heritage  - pianoforti e compositrici 2026": {
 "country": "",
+"jazz": false
+},
+"james blunt": {
+"country": "GB",
 "jazz": false
 },
 "jared james nichols": {
@@ -813,6 +829,10 @@
 },
 "kingfishr": {
 "country": "IE",
+"jazz": false
+},
+"klangphonics": {
+"country": "",
 "jazz": false
 },
 "klein": {
@@ -1207,6 +1227,10 @@
 "country": "GB",
 "jazz": false
 },
+"nouvelle vague": {
+"country": "FR",
+"jazz": true
+},
 "nusantara beat": {
 "country": "",
 "jazz": false
@@ -1453,6 +1477,10 @@
 },
 "siberian meat grinder": {
 "country": "RU",
+"jazz": false
+},
+"sigmatron": {
+"country": "",
 "jazz": false
 },
 "signs of the swarm": {
