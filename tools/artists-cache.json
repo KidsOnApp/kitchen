@@ -23,6 +23,10 @@
 "country": "CA",
 "jazz": false
 },
+"adrian mills": {
+"country": "",
+"jazz": false
+},
 "aerea": {
 "country": "ES",
 "jazz": false
@@ -231,6 +235,10 @@
 "country": "",
 "jazz": false
 },
+"canzoniere grecanico salentino": {
+"country": "IT",
+"jazz": false
+},
 "cara calma": {
 "country": "IT",
 "jazz": false
@@ -381,6 +389,10 @@
 },
 "dov'è liana": {
 "country": "",
+"jazz": false
+},
+"draconian": {
+"country": "SE",
 "jazz": false
 },
 "drupi": {
@@ -819,6 +831,10 @@
 "country": "",
 "jazz": false
 },
+"kid francescoli": {
+"country": "",
+"jazz": false
+},
 "kid kapichi": {
 "country": "",
 "jazz": false
@@ -984,6 +1000,10 @@
 "jazz": false
 },
 "magnitudo": {
+"country": "",
+"jazz": false
+},
+"mai dire goku": {
 "country": "",
 "jazz": false
 },
@@ -1333,6 +1353,10 @@
 },
 "pufuleti": {
 "country": "IT",
+"jazz": false
+},
+"queen of saba": {
+"country": "",
 "jazz": false
 },
 "queenmania": {
@@ -1805,6 +1829,10 @@
 },
 "vinicio capossela": {
 "country": "IT",
+"jazz": false
+},
+"visconti": {
+"country": "",
 "jazz": false
 },
 "voice actor": {
