@@ -307,6 +307,10 @@
 "country": "US",
 "jazz": false
 },
+"clara moroni": {
+"country": "IT",
+"jazz": false
+},
 "cocon javel": {
 "country": "",
 "jazz": false
@@ -513,6 +517,10 @@
 },
 "fasma": {
 "country": "IT",
+"jazz": false
+},
+"federico grazzini": {
+"country": "",
 "jazz": false
 },
 "fitness forever": {
@@ -743,6 +751,10 @@
 "country": "EE",
 "jazz": false
 },
+"inverno": {
+"country": "",
+"jazz": false
+},
 "irama": {
 "country": "IT",
 "jazz": false
@@ -787,6 +799,10 @@
 "country": "US",
 "jazz": false
 },
+"joan as police woman": {
+"country": "US",
+"jazz": false
+},
 "joe jackson": {
 "country": "",
 "jazz": true
@@ -809,6 +825,10 @@
 },
 "jungle": {
 "country": "GB",
+"jazz": false
+},
+"justine perry": {
+"country": "",
 "jazz": false
 },
 "kahil el'zabar": {
@@ -884,6 +904,10 @@
 "jazz": false
 },
 "l'beel": {
+"country": "",
+"jazz": false
+},
+"l'officina della camomilla": {
 "country": "",
 "jazz": false
 },
@@ -1005,6 +1029,10 @@
 },
 "mai dire goku": {
 "country": "",
+"jazz": false
+},
+"maison dieu": {
+"country": "IT",
 "jazz": false
 },
 "malika ayane": {
@@ -1267,6 +1295,10 @@
 "country": "PL",
 "jazz": false
 },
+"one step closer": {
+"country": "",
+"jazz": false
+},
 "onemic": {
 "country": "IT",
 "jazz": false
@@ -1495,12 +1527,20 @@
 "country": "IT",
 "jazz": false
 },
+"show me the body": {
+"country": "",
+"jazz": false
+},
 "siba": {
 "country": "BR",
 "jazz": false
 },
 "siberian meat grinder": {
 "country": "RU",
+"jazz": false
+},
+"siberiä": {
+"country": "",
 "jazz": false
 },
 "sigmatron": {
@@ -1541,6 +1581,10 @@
 },
 "softcult": {
 "country": "",
+"jazz": false
+},
+"son of the velvet rat": {
+"country": "AT",
 "jazz": false
 },
 "sondre lerche": {
@@ -1609,6 +1653,10 @@
 },
 "stump valley": {
 "country": "",
+"jazz": false
+},
+"subsonica": {
+"country": "IT",
 "jazz": false
 },
 "suffocation": {
@@ -1807,6 +1855,10 @@
 "country": "GB",
 "jazz": false
 },
+"unpeople": {
+"country": "GB",
+"jazz": false
+},
 "vegas jones": {
 "country": "IT",
 "jazz": false
@@ -1829,6 +1881,10 @@
 },
 "vinicio capossela": {
 "country": "IT",
+"jazz": false
+},
+"viscera": {
+"country": "GB",
 "jazz": false
 },
 "visconti": {

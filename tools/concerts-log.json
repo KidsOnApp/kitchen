@@ -1,5 +1,5 @@
 {
- "run": "2026-11-30T15:19:50+00:00",
+ "run": "2026-12-01T22:33:40+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -74,21 +74,18 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=3",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=3",
-   "events": 48
+   "events": 50
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
-   "events": 0
+   "events": 5
   }
  ],
  "dropped": [
   "2027-01-14 Sonohra (Milano, Santeria Toscana 31)",
   "2027-02-10 Sergio Caputo (Torino, Teatro Colosseo)"
  ],
- "errors": [
-  "musicbrainz Viscera: <HTTPError 503: 'Service Temporarily Unavailable'>",
-  "musicbrainz Joan As Police Woman: <HTTPError 503: 'Service Temporarily Unavailable'>"
- ],
+ "errors": [],
  "kept": 8
 }
