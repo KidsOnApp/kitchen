@@ -87,6 +87,10 @@
 "country": "",
 "jazz": false
 },
+"anaiis": {
+"country": "",
+"jazz": false
+},
 "andy stott": {
 "country": "",
 "jazz": false
@@ -144,6 +148,10 @@
 "jazz": false
 },
 "baby lasagna": {
+"country": "",
+"jazz": false
+},
+"basht.": {
 "country": "",
 "jazz": false
 },
@@ -587,6 +595,10 @@
 "country": "US",
 "jazz": false
 },
+"gautier capuçon": {
+"country": "FR",
+"jazz": false
+},
 "gaznevada": {
 "country": "IT",
 "jazz": false
@@ -649,6 +661,10 @@
 },
 "goodbye kings": {
 "country": "",
+"jazz": false
+},
+"gouge away": {
+"country": "US",
 "jazz": false
 },
 "grace cummings": {
@@ -792,6 +808,10 @@
 "jazz": true
 },
 "jersey": {
+"country": "",
+"jazz": false
+},
+"jesse the faccio": {
 "country": "",
 "jazz": false
 },
@@ -955,6 +975,10 @@
 "country": "IT",
 "jazz": false
 },
+"lewis ofman": {
+"country": "FR",
+"jazz": false
+},
 "like roses": {
 "country": "",
 "jazz": false
@@ -1017,6 +1041,10 @@
 },
 "madame": {
 "country": "IT",
+"jazz": false
+},
+"madison mcferrin": {
+"country": "",
 "jazz": false
 },
 "madman": {
@@ -1215,6 +1243,10 @@
 "country": "PT",
 "jazz": false
 },
+"naska": {
+"country": "IT",
+"jazz": false
+},
 "nayt": {
 "country": "IT",
 "jazz": false
@@ -1343,6 +1375,10 @@
 "country": "IT",
 "jazz": false
 },
+"pink floyd immersion": {
+"country": "",
+"jazz": false
+},
 "pino daniele": {
 "country": "IT",
 "jazz": false
@@ -1445,6 +1481,14 @@
 },
 "rkomi": {
 "country": "IT",
+"jazz": false
+},
+"rosa": {
+"country": "",
+"jazz": false
+},
+"royal blood": {
+"country": "GB",
 "jazz": false
 },
 "rumatera": {
@@ -1552,6 +1596,10 @@
 "jazz": false
 },
 "silent bob": {
+"country": "IT",
+"jazz": false
+},
+"simone panetti": {
 "country": "IT",
 "jazz": false
 },
@@ -1691,6 +1739,10 @@
 "country": "",
 "jazz": false
 },
+"tauro boys": {
+"country": "",
+"jazz": false
+},
 "tedua": {
 "country": "IT",
 "jazz": false
@@ -1806,6 +1858,10 @@
 "tom skinner": {
 "country": "GB",
 "jazz": true
+},
+"tommaso primo": {
+"country": "IT",
+"jazz": false
 },
 "tonino carotone": {
 "country": "ES",
