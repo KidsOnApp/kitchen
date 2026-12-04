@@ -1,62 +1,11 @@
 {
-"22simba": {
-"country": "IT",
-"jazz": false
-},
 "24 grana": {
 "country": "IT",
 "jazz": false
 },
+"_v": 2,
 "a good year": {
 "country": "",
-"jazz": false
-},
-"a nice noise": {
-"country": "",
-"jazz": false
-},
-"abba dream": {
-"country": "",
-"jazz": false
-},
-"accept": {
-"country": "DE",
-"jazz": false
-},
-"adri": {
-"country": "CA",
-"jazz": false
-},
-"adrian mills": {
-"country": "",
-"jazz": false
-},
-"aerea": {
-"country": "ES",
-"jazz": false
-},
-"aespa": {
-"country": "KR",
-"jazz": false
-},
-"aiello": {
-"country": "IT",
-"jazz": false
-},
-"albe": {
-"country": "IT",
-"jazz": false
-},
-"aldolà chivalà": {
-"country": "IT",
-"jazz": false
-},
-"alessandro bergonzoni": {
-"country": "",
-"jazz": false
-},
-"alessandro fiori": {
-"country": "IT",
 "jazz": false
 },
 "alifer": {
@@ -67,104 +16,16 @@
 "country": "DE",
 "jazz": false
 },
-"amari": {
-"country": "IT",
-"jazz": false
-},
-"amble": {
-"country": "IE",
-"jazz": false
-},
-"amedeo minghi": {
-"country": "IT",
-"jazz": false
-},
-"amon amarth": {
-"country": "SE",
-"jazz": false
-},
-"ana lua caiano": {
-"country": "",
-"jazz": false
-},
-"ana roxanne": {
-"country": "",
-"jazz": false
-},
-"anaiis": {
-"country": "",
-"jazz": false
-},
-"andy stott": {
-"country": "",
-"jazz": false
-},
-"anna castiglia": {
-"country": "IT",
-"jazz": false
-},
 "anna oxa": {
 "country": "IT",
-"jazz": false
-},
-"anneke van giersbergen": {
-"country": "NL",
-"jazz": false
-},
-"apple sauce": {
-"country": "",
-"jazz": false
-},
-"archspire": {
-"country": "CA",
-"jazz": false
-},
-"ariete": {
-"country": "",
-"jazz": false
-},
-"arisa": {
-"country": "IT",
-"jazz": false
-},
-"artemas": {
-"country": "GB",
-"jazz": false
-},
-"artica": {
-"country": "IT",
-"jazz": false
-},
-"artie 5ive": {
-"country": "",
-"jazz": false
-},
-"auroro borealo": {
-"country": "IT",
-"jazz": false
-},
-"ayra starr": {
-"country": "NG",
 "jazz": false
 },
 "babaman": {
 "country": "IT",
 "jazz": false
 },
-"baby lasagna": {
-"country": "",
-"jazz": false
-},
-"basht.": {
-"country": "",
-"jazz": false
-},
 "bassolino": {
 "country": "",
-"jazz": false
-},
-"beast in black": {
-"country": "FI",
 "jazz": false
 },
 "bee bee sea": {
@@ -175,39 +36,7 @@
 "country": "GB",
 "jazz": false
 },
-"benjamin clementine": {
-"country": "GB",
-"jazz": false
-},
-"bilal": {
-"country": "US",
-"jazz": false
-},
-"bill frisell": {
-"country": "US",
-"jazz": true
-},
 "bimbobell": {
-"country": "",
-"jazz": false
-},
-"birthh": {
-"country": "",
-"jazz": false
-},
-"blaze bayley": {
-"country": "GB",
-"jazz": false
-},
-"blind channel": {
-"country": "",
-"jazz": false
-},
-"blue": {
-"country": "GB",
-"jazz": false
-},
-"bonetti": {
 "country": "",
 "jazz": false
 },
@@ -215,84 +44,16 @@
 "country": "IE",
 "jazz": false
 },
-"bonobo": {
-"country": "GB",
-"jazz": true
-},
-"bryan adams": {
-"country": "CA",
-"jazz": false
-},
-"bull brigade": {
-"country": "IT",
-"jazz": false
-},
-"bullet for my valentine": {
-"country": "GB",
-"jazz": false
-},
-"c'mon tigre": {
-"country": "",
-"jazz": false
-},
-"cage the elephant": {
-"country": "US",
-"jazz": false
-},
-"calibro 35": {
-"country": "IT",
-"jazz": true
-},
-"camoufly": {
-"country": "",
-"jazz": false
-},
-"canzoniere grecanico salentino": {
-"country": "IT",
-"jazz": false
-},
-"cara calma": {
-"country": "IT",
-"jazz": false
-},
 "carlo corallo": {
 "country": "IT",
-"jazz": false
-},
-"caro (nl)": {
-"country": "",
-"jazz": false
-},
-"caterina": {
-"country": "",
 "jazz": false
 },
 "cesare cremonini": {
 "country": "IT",
 "jazz": false
 },
-"charlotte wessels": {
-"country": "NL",
-"jazz": false
-},
-"chasing abbey": {
-"country": "IE",
-"jazz": false
-},
 "chassol": {
 "country": "FR",
-"jazz": false
-},
-"chat pile": {
-"country": "US",
-"jazz": false
-},
-"chiara galiazzo": {
-"country": "IT",
-"jazz": false
-},
-"chiara kaufman": {
-"country": "",
 "jazz": false
 },
 "chico chico": {
@@ -307,40 +68,8 @@
 "country": "US",
 "jazz": false
 },
-"cico messina": {
-"country": "",
-"jazz": false
-},
-"cigno": {
-"country": "",
-"jazz": false
-},
 "city of the sun": {
 "country": "US",
-"jazz": false
-},
-"clara moroni": {
-"country": "IT",
-"jazz": false
-},
-"cocon javel": {
-"country": "",
-"jazz": false
-},
-"coez": {
-"country": "IT",
-"jazz": false
-},
-"colour haze": {
-"country": "DE",
-"jazz": false
-},
-"corrado rustici": {
-"country": "IT",
-"jazz": false
-},
-"cosmo": {
-"country": "IT",
 "jazz": false
 },
 "da captain trips": {
@@ -351,28 +80,8 @@
 "country": "GB",
 "jazz": false
 },
-"daniele silvestri": {
-"country": "IT",
-"jazz": false
-},
-"davide shorty": {
-"country": "IT",
-"jazz": false
-},
 "davide van de sfroos": {
 "country": "IT",
-"jazz": false
-},
-"daykoda": {
-"country": "IT",
-"jazz": false
-},
-"dead poet society": {
-"country": "",
-"jazz": false
-},
-"deary": {
-"country": "",
 "jazz": false
 },
 "dente": {
@@ -383,50 +92,6 @@
 "country": "NL",
 "jazz": false
 },
-"dirty honey": {
-"country": "US",
-"jazz": false
-},
-"discomostro": {
-"country": "",
-"jazz": false
-},
-"ditonellapiaga": {
-"country": "IT",
-"jazz": false
-},
-"dog andrea milano": {
-"country": "",
-"jazz": false
-},
-"don joe": {
-"country": "IT",
-"jazz": false
-},
-"dov'è liana": {
-"country": "",
-"jazz": false
-},
-"draconian": {
-"country": "SE",
-"jazz": false
-},
-"drupi": {
-"country": "IT",
-"jazz": false
-},
-"e-man": {
-"country": "",
-"jazz": false
-},
-"ed maverick": {
-"country": "MX",
-"jazz": false
-},
-"editors": {
-"country": "",
-"jazz": false
-},
 "ego": {
 "country": "",
 "jazz": false
@@ -435,39 +100,7 @@
 "country": "",
 "jazz": false
 },
-"eilis frawley": {
-"country": "",
-"jazz": false
-},
-"electric callboy": {
-"country": "DE",
-"jazz": false
-},
-"elgrandetoto": {
-"country": "MA",
-"jazz": false
-},
-"elio e le storie tese": {
-"country": "IT",
-"jazz": false
-},
-"emis killa": {
-"country": "IT",
-"jazz": false
-},
-"enhypen": {
-"country": "KR",
-"jazz": false
-},
-"enrico gabrielli": {
-"country": "",
-"jazz": false
-},
 "ensemble symphony orchestra": {
-"country": "IT",
-"jazz": false
-},
-"entics": {
 "country": "IT",
 "jazz": false
 },
@@ -477,65 +110,9 @@
 },
 "erykah badu": {
 "country": "US",
-"jazz": true
-},
-"esdeekid": {
-"country": "",
-"jazz": false
-},
-"etta": {
-"country": "",
-"jazz": false
-},
-"etta + loste + varlene | milano music week 2026": {
-"country": "",
-"jazz": false
-},
-"eugenio finardi": {
-"country": "IT",
-"jazz": false
-},
-"eva bloo": {
-"country": "",
-"jazz": false
-},
-"evergrey": {
-"country": "SE",
-"jazz": false
-},
-"expansion team soundsystem": {
-"country": "",
-"jazz": false
-},
-"f.a.m.": {
-"country": "",
 "jazz": false
 },
 "fabio concato": {
-"country": "IT",
-"jazz": false
-},
-"faccianuvola": {
-"country": "IT",
-"jazz": false
-},
-"fafa": {
-"country": "FR",
-"jazz": false
-},
-"fake names": {
-"country": "",
-"jazz": false
-},
-"fasma": {
-"country": "IT",
-"jazz": false
-},
-"federico grazzini": {
-"country": "",
-"jazz": false
-},
-"fitness forever": {
 "country": "IT",
 "jazz": false
 },
@@ -543,24 +120,8 @@
 "country": "",
 "jazz": false
 },
-"flame parade": {
-"country": "",
-"jazz": false
-},
-"fleshcrawl": {
-"country": "DE",
-"jazz": false
-},
-"fleshgod apocalypse": {
-"country": "IT",
-"jazz": false
-},
 "flotsam and jetsam": {
 "country": "US",
-"jazz": false
-},
-"francesca michielin": {
-"country": "IT",
 "jazz": false
 },
 "francesco de gregori": {
@@ -571,32 +132,8 @@
 "country": "IT",
 "jazz": false
 },
-"franco ricciardi": {
-"country": "IT",
-"jazz": false
-},
-"freya skye": {
-"country": "GB",
-"jazz": false
-},
-"funk tribu": {
-"country": "",
-"jazz": false
-},
 "föllakzoid": {
 "country": "CL",
-"jazz": false
-},
-"gabry ponte": {
-"country": "IT",
-"jazz": false
-},
-"gaia rollo": {
-"country": "IT",
-"jazz": false
-},
-"galapaghost": {
-"country": "US",
 "jazz": false
 },
 "gautier capuçon": {
@@ -611,14 +148,6 @@
 "country": "US",
 "jazz": false
 },
-"ghemon": {
-"country": "IT",
-"jazz": false
-},
-"ghinzu": {
-"country": "BE",
-"jazz": false
-},
 "ghostface killah": {
 "country": "US",
 "jazz": false
@@ -627,104 +156,16 @@
 "country": "",
 "jazz": false
 },
-"gilla band": {
-"country": "IE",
-"jazz": false
-},
-"gio evan": {
-"country": "IT",
-"jazz": false
-},
-"gioia lucia": {
-"country": "IT",
-"jazz": false
-},
-"giordana angi": {
-"country": "IT",
-"jazz": false
-},
-"giovanni lindo ferretti": {
-"country": "IT",
-"jazz": false
-},
-"girls in hawaii": {
-"country": "BE",
-"jazz": false
-},
 "giuse the lizia": {
 "country": "IT",
-"jazz": false
-},
-"glaive": {
-"country": "",
-"jazz": false
-},
-"gloria de oliveira": {
-"country": "",
-"jazz": false
-},
-"goodbye kings": {
-"country": "",
-"jazz": false
-},
-"gouge away": {
-"country": "US",
-"jazz": false
-},
-"grace cummings": {
-"country": "AU",
-"jazz": false
-},
-"greatwaterpressure": {
-"country": "IT",
-"jazz": false
-},
-"gurriers": {
-"country": "",
-"jazz": false
-},
-"gutalax": {
-"country": "CZ",
 "jazz": false
 },
 "hans zimmer": {
 "country": "US",
 "jazz": false
 },
-"haunt me": {
-"country": "",
-"jazz": false
-},
-"health": {
-"country": "US",
-"jazz": false
-},
-"hearts apart (it)": {
-"country": "",
-"jazz": false
-},
-"hector oaks": {
-"country": "",
-"jazz": false
-},
-"henge": {
-"country": "GB",
-"jazz": false
-},
-"henna": {
-"country": "",
-"jazz": false
-},
 "hercules & love affair": {
 "country": "US",
-"jazz": false
-},
-"high fade": {
-"country": "",
-"jazz": false
-},
-"hindarfjäll": {
-"country": "SE",
 "jazz": false
 },
 "hiver": {
@@ -735,11 +176,7 @@
 "country": "",
 "jazz": false
 },
-"hudson freeman": {
-"country": "",
-"jazz": false
-},
-"hugo russo": {
+"hyperwulff": {
 "country": "",
 "jazz": false
 },
@@ -747,24 +184,8 @@
 "country": "US",
 "jazz": false
 },
-"ice sealed eyes": {
-"country": "BE",
-"jazz": false
-},
-"iceage": {
-"country": "DK",
-"jazz": false
-},
-"il cairo": {
-"country": "",
-"jazz": false
-},
 "il mago del gelato": {
 "country": "IT",
-"jazz": false
-},
-"il re tarantola": {
-"country": "",
 "jazz": false
 },
 "il volo": {
@@ -783,260 +204,48 @@
 "country": "IT",
 "jazz": false
 },
-"irbis 37": {
-"country": "",
-"jazz": false
-},
-"irossa": {
-"country": "",
-"jazz": false
-},
-"isaiah rashad": {
-"country": "US",
-"jazz": true
-},
-"ismael serrano": {
-"country": "ES",
-"jazz": false
-},
-"italian heritage  - pianoforti e compositrici 2026": {
-"country": "",
-"jazz": false
-},
-"james blunt": {
-"country": "GB",
-"jazz": false
-},
-"jared james nichols": {
-"country": "",
-"jazz": false
-},
-"jazzanova": {
-"country": "DE",
-"jazz": true
-},
-"jersey": {
-"country": "",
-"jazz": false
-},
 "jesse the faccio": {
 "country": "",
 "jazz": false
 },
-"jesse welles": {
-"country": "US",
-"jazz": false
-},
-"joan as police woman": {
-"country": "US",
-"jazz": false
-},
-"joe jackson": {
-"country": "",
-"jazz": true
-},
 "john grant": {
 "country": "US",
-"jazz": false
-},
-"johnny marsiglia": {
-"country": "IT",
-"jazz": false
-},
-"josé gonzález": {
-"country": "SE",
-"jazz": false
-},
-"jpegmafia": {
-"country": "US",
-"jazz": false
-},
-"jungle": {
-"country": "GB",
-"jazz": false
-},
-"justine perry": {
-"country": "",
-"jazz": false
-},
-"kahil el'zabar": {
-"country": "",
-"jazz": false
-},
-"kaidi tatham": {
-"country": "GB",
 "jazz": false
 },
 "kayhan kalhor": {
 "country": "IR",
 "jazz": false
 },
-"keiyaa": {
-"country": "",
-"jazz": true
-},
-"kelly moran": {
-"country": "",
-"jazz": false
-},
-"kid francescoli": {
-"country": "",
-"jazz": false
-},
 "kid kapichi": {
 "country": "",
-"jazz": false
-},
-"king ayisoba": {
-"country": "GH",
-"jazz": false
-},
-"kingfishr": {
-"country": "IE",
-"jazz": false
-},
-"klangphonics": {
-"country": "",
-"jazz": false
-},
-"klein": {
-"country": "",
-"jazz": false
-},
-"kneecap": {
-"country": "IE",
-"jazz": false
-},
-"kodaline": {
-"country": "IE",
 "jazz": false
 },
 "kokadame": {
 "country": "",
 "jazz": false
 },
-"korn": {
-"country": "US",
-"jazz": false
-},
-"krikka reggae": {
-"country": "IT",
-"jazz": false
-},
-"kyle alessandro": {
-"country": "NO",
-"jazz": false
-},
-"l'antidote": {
-"country": "",
-"jazz": false
-},
-"l'beel": {
-"country": "",
-"jazz": false
-},
-"l'officina della camomilla": {
-"country": "",
-"jazz": false
-},
-"l.a. guns": {
-"country": "US",
-"jazz": false
-},
 "la fossa delle marianne": {
 "country": "",
-"jazz": false
-},
-"la municipàl": {
-"country": "IT",
-"jazz": false
-},
-"lagwagon": {
-"country": "US",
-"jazz": false
-},
-"laibach": {
-"country": "SI",
 "jazz": false
 },
 "lair": {
 "country": "UA",
 "jazz": false
 },
-"lamante": {
-"country": "IT",
-"jazz": false
-},
-"le vibrazioni": {
-"country": "IT",
-"jazz": false
-},
-"leap": {
-"country": "",
-"jazz": false
-},
-"leon faun": {
-"country": "IT",
-"jazz": false
-},
 "levante": {
 "country": "IT",
 "jazz": false
 },
-"lewis ofman": {
-"country": "FR",
-"jazz": false
-},
-"like roses": {
-"country": "",
-"jazz": false
-},
-"lina sastri": {
-"country": "IT",
-"jazz": false
-},
-"linecheck | meeting pass 2026": {
-"country": "",
-"jazz": false
-},
-"liveplay - coldplay experience": {
-"country": "",
-"jazz": false
-},
-"lo stretto indispensabile": {
-"country": "IT",
-"jazz": false
-},
 "lost in kyiv": {
-"country": "",
-"jazz": false
-},
-"lostatobrado": {
-"country": "",
-"jazz": false
-},
-"lowtopic": {
-"country": "",
+"country": "FR",
 "jazz": false
 },
 "luca testa": {
 "country": "",
 "jazz": false
 },
-"lucas debargue": {
-"country": "FR",
-"jazz": false
-},
-"luciano macchia crooner": {
-"country": "IT",
-"jazz": false
-},
 "lucio corsi": {
 "country": "IT",
-"jazz": false
-},
-"lucy kruger & the lost boys": {
-"country": "",
 "jazz": false
 },
 "ludovico einaudi": {
@@ -1051,27 +260,11 @@
 "country": "IT",
 "jazz": false
 },
-"madison mcferrin": {
-"country": "",
-"jazz": false
-},
 "madman": {
 "country": "IT",
 "jazz": false
 },
-"magnitudo": {
-"country": "",
-"jazz": false
-},
-"mai dire goku": {
-"country": "",
-"jazz": false
-},
 "maison dieu": {
-"country": "IT",
-"jazz": false
-},
-"malika ayane": {
 "country": "IT",
 "jazz": false
 },
@@ -1083,23 +276,11 @@
 "country": "",
 "jazz": false
 },
-"mara sattei": {
-"country": "IT",
-"jazz": false
-},
-"marco carola": {
-"country": "IT",
-"jazz": false
-},
 "marco fracasia": {
 "country": "",
 "jazz": false
 },
 "marco mengoni": {
-"country": "IT",
-"jazz": false
-},
-"margherita vicario": {
 "country": "IT",
 "jazz": false
 },
@@ -1111,31 +292,7 @@
 "country": "IT",
 "jazz": false
 },
-"massimo silverio": {
-"country": "",
-"jazz": false
-},
-"master peace": {
-"country": "",
-"jazz": false
-},
-"maségo": {
-"country": "",
-"jazz": false
-},
-"materazi future club": {
-"country": "IT",
-"jazz": false
-},
 "matrioska": {
-"country": "IT",
-"jazz": false
-},
-"maurice fulton": {
-"country": "GB",
-"jazz": false
-},
-"mauro ermanno giovanardi": {
 "country": "IT",
 "jazz": false
 },
@@ -1151,47 +308,7 @@
 "country": "IT",
 "jazz": false
 },
-"mazaratee": {
-"country": "",
-"jazz": false
-},
-"mechatok": {
-"country": "",
-"jazz": false
-},
-"meganoidi": {
-"country": "IT",
-"jazz": false
-},
-"melancholia": {
-"country": "IT",
-"jazz": false
-},
-"meltt": {
-"country": "",
-"jazz": false
-},
-"metal carter": {
-"country": "IT",
-"jazz": false
-},
 "michele bravi": {
-"country": "IT",
-"jazz": false
-},
-"michele zarrillo": {
-"country": "IT",
-"jazz": false
-},
-"milanosport": {
-"country": "",
-"jazz": false
-},
-"minstrel high": {
-"country": "",
-"jazz": false
-},
-"mobrici": {
 "country": "IT",
 "jazz": false
 },
@@ -1199,44 +316,12 @@
 "country": "IT",
 "jazz": false
 },
-"modestep": {
-"country": "GB",
-"jazz": false
-},
-"momoko gill": {
-"country": "",
-"jazz": false
-},
-"monolord": {
-"country": "SE",
-"jazz": false
-},
-"montell fish": {
-"country": "US",
-"jazz": false
-},
-"moon walker": {
-"country": "",
-"jazz": false
-},
 "moretti": {
 "country": "",
 "jazz": false
 },
-"mori": {
-"country": "",
-"jazz": false
-},
-"muse": {
-"country": "GB",
-"jazz": false
-},
 "musica dei cieli 2026": {
 "country": "",
-"jazz": false
-},
-"mystery ensemble": {
-"country": "GB",
 "jazz": false
 },
 "nabat": {
@@ -1247,18 +332,6 @@
 "country": "",
 "jazz": false
 },
-"napa": {
-"country": "PT",
-"jazz": false
-},
-"naska": {
-"country": "IT",
-"jazz": false
-},
-"nayt": {
-"country": "IT",
-"jazz": false
-},
 "nebula": {
 "country": "US",
 "jazz": false
@@ -1267,19 +340,7 @@
 "country": "US",
 "jazz": false
 },
-"neri per caso": {
-"country": "IT",
-"jazz": false
-},
-"nessi gomes": {
-"country": "GB",
-"jazz": false
-},
 "new candys": {
-"country": "IT",
-"jazz": false
-},
-"nex cassel": {
 "country": "IT",
 "jazz": false
 },
@@ -1291,14 +352,6 @@
 "country": "GB",
 "jazz": false
 },
-"noah gundersen": {
-"country": "US",
-"jazz": false
-},
-"nocturnal depression": {
-"country": "FR",
-"jazz": false
-},
 "noemi": {
 "country": "IT",
 "jazz": false
@@ -1307,88 +360,8 @@
 "country": "IT",
 "jazz": false
 },
-"norbert r. stammberger": {
-"country": "",
-"jazz": false
-},
-"not my value": {
-"country": "IT",
-"jazz": false
-},
-"nothing but thieves": {
-"country": "GB",
-"jazz": false
-},
-"nouvelle vague": {
-"country": "FR",
-"jazz": true
-},
-"nusantara beat": {
-"country": "",
-"jazz": false
-},
-"obscura": {
-"country": "DE",
-"jazz": true
-},
-"omar souleyman": {
-"country": "",
-"jazz": false
-},
-"omasta": {
-"country": "PL",
-"jazz": false
-},
-"one step closer": {
-"country": "",
-"jazz": false
-},
-"onemic": {
-"country": "IT",
-"jazz": false
-},
-"pacifico": {
-"country": "US",
-"jazz": false
-},
-"painted vein": {
-"country": "",
-"jazz": false
-},
-"paky": {
-"country": "IT",
-"jazz": false
-},
-"palaye royale": {
-"country": "US",
-"jazz": false
-},
-"paola turci": {
-"country": "IT",
-"jazz": false
-},
-"pauli pocket": {
-"country": "",
-"jazz": false
-},
-"perceval": {
-"country": "FR",
-"jazz": false
-},
-"peter hammill": {
-"country": "GB",
-"jazz": false
-},
 "philippe jaroussky": {
 "country": "FR",
-"jazz": false
-},
-"pinguini tattici nucleari": {
-"country": "IT",
-"jazz": false
-},
-"pink floyd immersion": {
-"country": "",
 "jazz": false
 },
 "pino daniele": {
@@ -1399,83 +372,11 @@
 "country": "",
 "jazz": false
 },
-"pitbull": {
-"country": "US",
-"jazz": false
-},
-"plástica": {
-"country": "ES",
-"jazz": false
-},
 "pole": {
 "country": "DE",
 "jazz": false
 },
-"polyphia": {
-"country": "US",
-"jazz": false
-},
-"popa": {
-"country": "",
-"jazz": false
-},
-"portugal. the man": {
-"country": "US",
-"jazz": false
-},
-"praying mantis": {
-"country": "GB",
-"jazz": false
-},
-"psychedelic porn crumpets": {
-"country": "AU",
-"jazz": false
-},
-"pufuleti": {
-"country": "IT",
-"jazz": false
-},
-"queen of saba": {
-"country": "",
-"jazz": false
-},
-"queenmania": {
-"country": "IT",
-"jazz": false
-},
-"quercia": {
-"country": "IT",
-"jazz": false
-},
-"quintorigo": {
-"country": "IT",
-"jazz": false
-},
-"radwan ghazi moumneh & frédéric d. oberland": {
-"country": "",
-"jazz": false
-},
-"raffy bushman": {
-"country": "",
-"jazz": true
-},
 "rareș": {
-"country": "IT",
-"jazz": false
-},
-"razorlight": {
-"country": "GB",
-"jazz": false
-},
-"rebecca ferguson": {
-"country": "GB",
-"jazz": false
-},
-"red mic": {
-"country": "",
-"jazz": false
-},
-"rhapsody of fire": {
 "country": "IT",
 "jazz": false
 },
@@ -1487,20 +388,8 @@
 "country": "",
 "jazz": false
 },
-"ritmo tribale": {
-"country": "IT",
-"jazz": false
-},
-"rkomi": {
-"country": "IT",
-"jazz": false
-},
 "rosa": {
 "country": "",
-"jazz": false
-},
-"royal blood": {
-"country": "GB",
 "jazz": false
 },
 "rumatera": {
@@ -1515,64 +404,8 @@
 "country": "US",
 "jazz": false
 },
-"saint levant": {
-"country": "",
-"jazz": false
-},
-"samuel": {
-"country": "",
-"jazz": false
-},
-"santamarea": {
-"country": "IT",
-"jazz": false
-},
-"sassy 009": {
-"country": "",
-"jazz": false
-},
-"satantango": {
-"country": "IT",
-"jazz": false
-},
-"savana funk": {
-"country": "IT",
-"jazz": false
-},
-"sayf": {
-"country": "",
-"jazz": false
-},
-"schur": {
-"country": "",
-"jazz": false
-},
-"seltsam": {
-"country": "",
-"jazz": false
-},
-"sergio cammariere": {
-"country": "IT",
-"jazz": true
-},
-"sergio caputo": {
-"country": "IT",
-"jazz": true
-},
-"seun kuti": {
-"country": "NG",
-"jazz": false
-},
-"sfera ebbasta": {
-"country": "IT",
-"jazz": false
-},
 "shandon": {
 "country": "IT",
-"jazz": false
-},
-"shandon + los fastidios | ska punk oi fest vol. 2 2026": {
-"country": "",
 "jazz": false
 },
 "sherrita duran": {
@@ -1583,10 +416,6 @@
 "country": "IT",
 "jazz": false
 },
-"show me the body": {
-"country": "",
-"jazz": false
-},
 "siba": {
 "country": "BR",
 "jazz": false
@@ -1595,136 +424,20 @@
 "country": "RU",
 "jazz": false
 },
-"siberiä": {
-"country": "",
-"jazz": false
-},
-"sigmatron": {
-"country": "",
-"jazz": false
-},
-"signs of the swarm": {
-"country": "US",
-"jazz": false
-},
-"silent bob": {
-"country": "IT",
-"jazz": false
-},
-"simone panetti": {
-"country": "IT",
-"jazz": false
-},
 "skiantos": {
 "country": "IT",
-"jazz": false
-},
-"skyjoggers": {
-"country": "",
-"jazz": false
-},
-"sleeping with sirens": {
-"country": "US",
-"jazz": false
-},
-"slift": {
-"country": "FR",
-"jazz": false
-},
-"slow pilot": {
-"country": "BE",
-"jazz": false
-},
-"sofia gabanna": {
-"country": "",
-"jazz": false
-},
-"softcult": {
-"country": "",
-"jazz": false
-},
-"son of the velvet rat": {
-"country": "AT",
-"jazz": false
-},
-"sondre lerche": {
-"country": "NO",
 "jazz": false
 },
 "sonohra": {
 "country": "IT",
 "jazz": true
 },
-"sothiac": {
-"country": "",
-"jazz": false
-},
-"sottotono": {
-"country": "IT",
-"jazz": false
-},
 "soweto gospel choir": {
 "country": "ZA",
 "jazz": false
 },
-"spain": {
-"country": "US",
-"jazz": false
-},
 "spartiti (max collini + jukka reverberi)": {
 "country": "",
-"jazz": false
-},
-"speaker music": {
-"country": "",
-"jazz": false
-},
-"special stage - finale 2026": {
-"country": "",
-"jazz": false
-},
-"spite": {
-"country": "",
-"jazz": false
-},
-"sports": {
-"country": "",
-"jazz": false
-},
-"spyair": {
-"country": "JP",
-"jazz": false
-},
-"statuto": {
-"country": "IT",
-"jazz": false
-},
-"steve hackett": {
-"country": "GB",
-"jazz": false
-},
-"steve wynn": {
-"country": "US",
-"jazz": false
-},
-"stray kids tribute": {
-"country": "",
-"jazz": false
-},
-"stump valley": {
-"country": "",
-"jazz": false
-},
-"subsonica": {
-"country": "IT",
-"jazz": false
-},
-"suffocation": {
-"country": "US",
-"jazz": false
-},
-"sugarfree": {
-"country": "PH",
 "jazz": false
 },
 "suicide commando": {
@@ -1732,38 +445,6 @@
 "jazz": false
 },
 "sunshine gospel choir": {
-"country": "",
-"jazz": false
-},
-"swimming paul": {
-"country": "",
-"jazz": false
-},
-"system olympia": {
-"country": "GB",
-"jazz": false
-},
-"sólstafir": {
-"country": "IS",
-"jazz": false
-},
-"tango buenos aires": {
-"country": "",
-"jazz": false
-},
-"tauro boys": {
-"country": "",
-"jazz": false
-},
-"tedua": {
-"country": "IT",
-"jazz": false
-},
-"telestar": {
-"country": "",
-"jazz": false
-},
-"tersø": {
 "country": "",
 "jazz": false
 },
@@ -1775,112 +456,12 @@
 "country": "",
 "jazz": false
 },
-"the darts - us": {
-"country": "",
-"jazz": false
-},
-"the howlers": {
-"country": "GB",
-"jazz": false
-},
-"the kid laroi.": {
-"country": "",
-"jazz": false
-},
-"the last internationale": {
-"country": "US",
-"jazz": false
-},
 "the last vinci": {
-"country": "",
-"jazz": false
-},
-"the magical music of harry potter": {
-"country": "",
-"jazz": false
-},
-"the messthetics": {
-"country": "US",
-"jazz": true
-},
-"the molotovs": {
-"country": "",
-"jazz": false
-},
-"the music of hans zimmer": {
-"country": "",
-"jazz": false
-},
-"the ocean": {
-"country": "DE",
-"jazz": false
-},
-"the pete roth trio": {
-"country": "",
-"jazz": false
-},
-"the pretty reckless": {
-"country": "US",
-"jazz": false
-},
-"the royston club": {
-"country": "",
-"jazz": false
-},
-"the tallest man on earth": {
-"country": "SE",
-"jazz": false
-},
-"the ugly": {
-"country": "CA",
-"jazz": false
-},
-"the veils": {
-"country": "GB",
-"jazz": false
-},
-"the wall": {
-"country": "",
-"jazz": false
-},
-"the witcher": {
-"country": "",
-"jazz": false
-},
-"the zen circus": {
-"country": "IT",
-"jazz": false
-},
-"theory of a deadman": {
-"country": "CA",
-"jazz": false
-},
-"tinkertoyz": {
-"country": "",
-"jazz": false
-},
-"tito and tarantula": {
-"country": "",
-"jazz": false
-},
-"tlf trio": {
 "country": "",
 "jazz": false
 },
 "tmrw talk": {
 "country": "",
-"jazz": false
-},
-"tom skinner": {
-"country": "GB",
-"jazz": true
-},
-"tommaso primo": {
-"country": "IT",
-"jazz": false
-},
-"tonino carotone": {
-"country": "ES",
 "jazz": false
 },
 "tonique & man": {
@@ -1891,115 +472,23 @@
 "country": "IT",
 "jazz": false
 },
-"toody cole": {
-"country": "US",
-"jazz": false
-},
-"toquinho": {
-"country": "BR",
-"jazz": false
-},
-"tori kelly": {
-"country": "US",
-"jazz": false
-},
-"tre allegri ragazzi morti": {
-"country": "IT",
-"jazz": false
-},
-"trym": {
-"country": "FR",
-"jazz": false
-},
 "týr": {
 "country": "FO",
-"jazz": false
-},
-"u.d.o.": {
-"country": "DE",
-"jazz": false
-},
-"ugly (uk)": {
-"country": "",
 "jazz": false
 },
 "ulan bator": {
 "country": "",
 "jazz": false
 },
-"ultraviolence": {
-"country": "GB",
-"jazz": false
-},
-"unpeople": {
-"country": "GB",
-"jazz": false
-},
-"vegas jones": {
-"country": "IT",
-"jazz": false
-},
-"venerus": {
-"country": "IT",
-"jazz": false
-},
-"venjent": {
-"country": "GB",
-"jazz": false
-},
-"veronica fusaro": {
-"country": "",
-"jazz": false
-},
-"viii strada": {
-"country": "",
-"jazz": false
-},
-"vinicio capossela": {
-"country": "IT",
-"jazz": false
-},
 "viscera": {
 "country": "GB",
-"jazz": false
-},
-"visconti": {
-"country": "",
 "jazz": false
 },
 "voice actor": {
 "country": "",
 "jazz": false
 },
-"voina": {
-"country": "IT",
-"jazz": false
-},
-"vultures vengeance": {
-"country": "",
-"jazz": false
-},
-"we love 2000": {
-"country": "",
-"jazz": false
-},
-"wel": {
-"country": "PR",
-"jazz": false
-},
 "wesghost": {
-"country": "US",
-"jazz": false
-},
-"west side story": {
-"country": "",
-"jazz": false
-},
-"westside cowboy": {
-"country": "GB",
-"jazz": false
-},
-"widowspeak": {
 "country": "US",
 "jazz": false
 },
@@ -2007,24 +496,8 @@
 "country": "",
 "jazz": false
 },
-"yendry": {
-"country": "",
-"jazz": false
-},
-"zebrahead": {
-"country": "",
-"jazz": false
-},
-"zimmer90": {
-"country": "DE",
-"jazz": false
-},
 "årabrot": {
 "country": "NO",
 "jazz": false
-},
-"союз": {
-"country": "",
-"jazz": true
 }
 }
