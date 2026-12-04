@@ -3,6 +3,10 @@
 "country": "IT",
 "jazz": false
 },
+"24 grana": {
+"country": "IT",
+"jazz": false
+},
 "a good year": {
 "country": "",
 "jazz": false
@@ -723,6 +727,10 @@
 "country": "SE",
 "jazz": false
 },
+"hiver": {
+"country": "",
+"jazz": false
+},
 "hubris. (ch)": {
 "country": "",
 "jazz": false
@@ -1249,6 +1257,10 @@
 },
 "nayt": {
 "country": "IT",
+"jazz": false
+},
+"nebula": {
+"country": "US",
 "jazz": false
 },
 "neptune": {
@@ -1827,6 +1839,10 @@
 "country": "GB",
 "jazz": false
 },
+"the wall": {
+"country": "",
+"jazz": false
+},
 "the witcher": {
 "country": "",
 "jazz": false
@@ -1885,6 +1901,10 @@
 },
 "tori kelly": {
 "country": "US",
+"jazz": false
+},
+"tre allegri ragazzi morti": {
+"country": "IT",
 "jazz": false
 },
 "trym": {
