@@ -18,6 +18,9 @@ jobs:
       - name: concerts
         run: python tools/concerts.py
         continue-on-error: true
+      - name: jazz news
+        run: python tools/jazznews.py
+        continue-on-error: true
       - name: photos
         run: python tools/photos.py
         continue-on-error: true
@@ -28,5 +31,6 @@ jobs:
           git config user.name "kitchen-bot"
           git config user.email "kitchen-bot@users.noreply.github.com"
           git add concerts.json tools/artists-cache.json tools/concerts-log.json
+          [ -f jazz.json ] && git add jazz.json tools/jazznews-log.json
           [ -f photos.json ] && git add photos.json tools/photos-state.json
           git diff --cached --quiet || (git commit -m "Update concerts and photos [skip ci]" && git push)

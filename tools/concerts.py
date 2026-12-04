@@ -15,10 +15,15 @@ CITIES = [
 ]
 GENRE = "jazz"
 # Concerts at these places count as jazz whatever the artist's tags say
-JAZZ_VENUES = ["blue note", "jazz", "folkclub", "folk club", "torino jazz"]
-JAZZ_TAGS = ("jazz", "bebop", "hard bop", "bossa nova", "big band", "swing", "fusion")
+JAZZ_VENUES = ["blue note", "jazz"]
+# An artist counts as jazz when one of its 3 most voted MusicBrainz tags is a jazz style
+JAZZ_TAGS = ("jazz", "bebop", "hard bop", "post-bop", "free jazz", "big band", "jazz fusion",
+             "vocal jazz", "modal jazz", "spiritual jazz", "cool jazz", "latin jazz", "avant-garde jazz",
+             "contemporary jazz", "jazz piano", "jazz guitar", "jazz trio", "ecm")
+NOT_JAZZ = ("jazz rap", "jazz-rap", "jazz hop", "jazz-hop", "nu jazz", "nu-jazz", "acid jazz", "jazz-funk",
+            "jazztronica", "jazz metal", "jazz-metal")
 ALL_PAGES = 6            # pages of the all-genres listing to read per city (about 50 concerts each)
-DAYS_AHEAD = 120
+DAYS_AHEAD = 45           # only concerts in the next ~6 weeks
 MAX_EVENTS = 30
 UA = "kitchen-tv-page/1.0 (personal page; https://github.com/KidsOnApp/kitchen)"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -71,6 +76,8 @@ try:
     cache = json.load(open(CACHE_FILE))
 except (OSError, ValueError):
     cache = {}
+if cache.get("_v") != 2:          # older cache used a looser jazz test: start again
+    cache = {"_v": 2}
 last_mb = [0.0]
 
 
@@ -103,8 +110,9 @@ def artist_info(name):
                 if not country:
                     area = (a.get("area") or {}).get("name", "")
                     country = "IT" if area in ("Italy", "Italia") else ""
-                tags = [t.get("name", "").lower() for t in a.get("tags", []) or []]
-                jazz = any(j in t for t in tags for j in JAZZ_TAGS)
+                tags = sorted(a.get("tags", []) or [], key=lambda t: -int(t.get("count", 0)))
+                top = [t.get("name", "").lower() for t in tags[:3]]
+                jazz = any(t in JAZZ_TAGS or ("jazz" in t and t not in NOT_JAZZ) for t in top)
                 break
     except Exception as e:
         log["errors"].append(f"musicbrainz {name}: {e!r}"[:200])
@@ -162,7 +170,7 @@ keep = []
 for e in sorted(events, key=lambda x: (x["date"], x["time"])):
     head = e["artists"][0]
     jazz_venue = any(v in e["venue"].lower() for v in JAZZ_VENUES)
-    if not (e["jazz_page"] or jazz_venue):
+    if not jazz_venue:
         info = artist_info(head)
         if not info["jazz"]:
             continue                                     # not jazz: skip quietly
