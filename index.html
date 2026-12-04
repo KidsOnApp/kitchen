@@ -840,17 +840,30 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
 (function () {
   if (!CONFIG.announce) return;
   const test = new URLSearchParams(location.search).get("annuncio");
-  let ac = null, info = null;
+  let ac = null, info = null, pending = null;
   const played = {};
+  // test mode: a status line on screen says what is happening
+  const say = msg => {
+    if (!test) return;
+    let el = document.getElementById("annStatus");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "annStatus";
+      el.style.cssText = "position:fixed;left:2vw;top:2.2vh;transform:translateY(160%);font:300 min(1.4vw,2.4vh) sans-serif;color:#ffd98c;z-index:9";
+      document.body.appendChild(el);
+    }
+    el.textContent = "Annuncio: " + msg;
+  };
   const hm = s => Number(s.slice(0, 2)) * 60 + Number(s.slice(3, 5));
   const todayKey = () => fmtDayKey.format(new Date());
 
   // TV browsers may only allow sound after a key press: any remote key unlocks it
-  function unlock() {
+  function unlock(ev) {
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
       if (ac.state === "suspended") ac.resume();
-    } catch (e) { /* no Web Audio */ }
+    } catch (e) { say("Web Audio non disponibile (" + e.name + ")"); }
+    if (ev && pending) { const w = pending; pending = null; say("tasto premuto, riprovo…"); play(w); }
   }
   ["keydown", "click", "touchstart"].forEach(ev => window.addEventListener(ev, unlock, { passive: true }));
 
@@ -880,12 +893,19 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
   function play(which) {
     const a = new Audio(`audio/${which}.mp3?d=${info ? info.date : Date.now()}`);
     a.volume = 0;
+    a.onerror = () => say("file audio non caricato (" + (a.error ? a.error.code : "?") + ")");
     const wait = chime();
+    say(`campanella (audio ${ac ? ac.state : "assente"})…`);
     setTimeout(() => {
       a.play().then(() => {
+        say(`sto parlando: ${which}`);
+        a.onended = () => say(`finito (${which}) — tutto ok`);
         let v = 0;                                   // gentle fade-in
         const f = setInterval(() => { v = Math.min(CONFIG.announceVolume, v + 0.03); a.volume = v; if (v >= CONFIG.announceVolume) clearInterval(f); }, 60);
-      }).catch(() => { /* sound not allowed yet: press a key on the remote once */ });
+      }).catch(e => {
+        pending = which;                             // played as soon as a key is pressed
+        say(`audio bloccato dal browser (${e.name}): premi OK sul telecomando`);
+      });
     }, wait);
   }
 
@@ -910,7 +930,13 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
     });
   }
 
-  loadInfo().then(() => { if (test) setTimeout(() => play(test === "tramonto" ? "tramonto" : "alba"), 3000); });
+  if (test) say("in attesa…");
+  loadInfo().then(() => {
+    if (test) {
+      say(info ? `registrazioni del ${info.date}, parto tra 3 secondi` : "announce.json non trovato");
+      setTimeout(() => play(test === "tramonto" ? "tramonto" : "alba"), 3000);
+    }
+  });
   setInterval(loadInfo, 3 * 3600 * 1000);
   setInterval(check, 20000);
 })();
