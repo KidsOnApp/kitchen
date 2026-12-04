@@ -215,11 +215,11 @@ const CONFIG = {
   // maxAgeHours = older items are dropped; max = how many items to keep from that feed.
   newsFeeds: [
     { name: "ANSA",             group: "news", maxAgeHours: 12,  max: 15, url: "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml" },
-    { name: "Guardian Jazz",    group: "jazz", maxAgeHours: 240, max: 4,  url: "https://www.theguardian.com/music/jazz/rss" },
-    { name: "London Jazz News", group: "jazz", maxAgeHours: 168, max: 4,  url: "https://londonjazznews.com/feed/" },
-    { name: "JazzTimes",        group: "jazz", maxAgeHours: 240, max: 4,  url: "https://jazztimes.com/feed/" }
   ],
-  jazzEvery: 3,                   // one jazz item after every 3 headlines
+  // Jazz headlines: chosen every night by the GitHub job (tools/jazznews.py) from JazzTimes and
+  // Guardian Jazz — last 5 days only, no gig listings or announcements, at most 6.
+  jazzFile: "jazz.json",
+  jazzEvery: 5,                   // one jazz item after every 5 headlines
   // Upcoming jazz concerts in Milano and Torino by non-Italian artists.
   // concerts.json is rebuilt every night by the GitHub job in .github/workflows/concerts.yml
   concertsFile: "concerts.json",
@@ -504,6 +504,13 @@ async function loadNews() {
         .forEach(it => (groups[f.group] || groups.news).push(it));
     } catch (e) { /* skip this feed */ }
   }));
+  if (CONFIG.jazzFile) {
+    try {
+      const r = await fetch(CONFIG.jazzFile, { cache: "no-store" });
+      if (r.ok) (await r.json()).items.forEach(it =>
+        groups.jazz.push({ src: it.src, title: it.title, date: it.date ? new Date(it.date) : null }));
+    } catch (e) { /* no jazz this time */ }
+  }
   const byDate = (a, b) => (b.date || 0) - (a.date || 0);
   groups.news.sort(byDate);
   groups.jazz.sort(byDate);

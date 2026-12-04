@@ -11,7 +11,6 @@ import xml.etree.ElementTree as ET
 FEEDS = [
     {"name": "JazzTimes",        "url": "https://jazztimes.com/feed/",                 "trusted": True},
     {"name": "Guardian Jazz",    "url": "https://www.theguardian.com/music/jazz/rss",  "trusted": False},
-    {"name": "London Jazz News", "url": "https://londonjazznews.com/feed/",            "trusted": False},
 ]
 MAX_AGE_DAYS = 5
 PER_FEED = 3
