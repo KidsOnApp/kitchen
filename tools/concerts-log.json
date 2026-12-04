@@ -1,5 +1,5 @@
 {
- "run": "2026-12-04T14:46:19+00:00",
+ "run": "2026-12-04T15:01:02+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -90,8 +90,6 @@
  "dropped": [
   "2027-01-14 Sonohra (Milano, Santeria Toscana 31)"
  ],
- "errors": [
-  "musicbrainz Giovanni Lindo Ferretti: <HTTPError 503: 'Service Temporarily Unavailable'>"
- ],
+ "errors": [],
  "kept": 0
 }
