@@ -229,7 +229,7 @@ const CONFIG = {
   newsSpeed: 70,                  // scroll speed, pixels per second
   photoSeconds: 60,
   weatherMinutes: 15,
-  reloadHours: 6,
+  reloadHours: 6,                 // full reload (only while the voice is not yet enabled; otherwise only when the page changes)
   // Animated weather over the photos (rain, snow, fog, clouds, lightning, sun, stars), like the iPhone weather app.
   // To preview an effect add ?fx=rain (or snow, storm, fog, cloudy, clear, night, drizzle) to the address.
   weatherFx: true,
@@ -840,7 +840,12 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
 (function () {
   if (!CONFIG.announce) return;
   const test = new URLSearchParams(location.search).get("annuncio");
-  let ac = null, info = null, pending = null;
+  let ac = null, info = null, pending = null, unlocked = false;
+  // ONE audio element for every announcement: once it has played after a key press,
+  // the TV browser lets it play again later without asking
+  const voice = new Audio();
+  const SILENT = "data:audio/wav;base64,UklGRmQGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YUAGAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA";
+  window.voiceUnlocked = () => unlocked;
   const played = {};
   // test mode: a status line on screen says what is happening
   const say = msg => {
@@ -858,14 +863,41 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
   const todayKey = () => fmtDayKey.format(new Date());
 
   // TV browsers may only allow sound after a key press: any remote key unlocks it
-  function unlock(ev) {
+  // small muted-speaker mark in the corner while the voice is not enabled
+  const mark = document.createElement("div");
+  mark.textContent = "🔇";
+  mark.title = "Premi OK per attivare la voce";
+  mark.style.cssText = "position:fixed;right:1.2vw;bottom:1.2vh;font-size:min(1.4vw,2.4vh);opacity:.45;z-index:9";
+  document.body.appendChild(mark);
+
+  function setUnlocked() {
+    if (unlocked) return;
+    unlocked = true;
+    mark.remove();
+    say("voce attivata");
+    if (pending) { const w = pending; pending = null; play(w); }
+  }
+  function unlock() {
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
       if (ac.state === "suspended") ac.resume();
     } catch (e) { say("Web Audio non disponibile (" + e.name + ")"); }
-    if (ev && pending) { const w = pending; pending = null; say("tasto premuto, riprovo…"); play(w); }
+    if (unlocked) return;
+    // must start inside the key press itself: a silent clip on the shared element
+    voice.src = SILENT;
+    voice.volume = 0;
+    const p = voice.play();
+    if (p && p.then) p.then(setUnlocked).catch(e => say(`ancora bloccato (${e.name}): premi di nuovo OK`));
+    else setUnlocked();
   }
-  ["keydown", "click", "touchstart"].forEach(ev => window.addEventListener(ev, unlock, { passive: true }));
+  ["keydown", "keyup", "mousedown", "click", "touchstart"].forEach(ev =>
+    window.addEventListener(ev, unlock, { passive: true, capture: true }));
+  // maybe sound is already allowed (some browsers): try once quietly
+  try {
+    voice.src = SILENT; voice.volume = 0;
+    const p0 = voice.play();
+    if (p0 && p0.then) p0.then(setUnlocked).catch(() => {});
+  } catch (e) { /* stays locked */ }
 
   // two soft bell notes, like a radio station ident
   function chime() {
@@ -891,7 +923,14 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
   }
 
   function play(which) {
-    const a = new Audio(`audio/${which}.mp3?d=${info ? info.date : Date.now()}`);
+    if (!unlocked) {
+      pending = which;
+      say("audio bloccato dal browser: premi OK sul telecomando");
+      return;
+    }
+    const a = voice;
+    a.pause();
+    a.src = `audio/${which}.mp3?d=${info ? info.date : Date.now()}`;
     a.volume = 0;
     a.onerror = () => say("file audio non caricato (" + (a.error ? a.error.code : "?") + ")");
     const wait = chime();
@@ -963,7 +1002,22 @@ document.addEventListener("click", () => {
   }
 });
 
-setTimeout(() => location.reload(), CONFIG.reloadHours * 3600 * 1000);
+// Reload to pick up new versions of the page. While the voice is enabled a reload would
+// disable it again, so then the page reloads only when index.html has actually changed.
+(async function () {
+  const grab = async () => {
+    try { const r = await fetch(location.pathname + "?v=" + Date.now(), { cache: "no-store" }); return r.ok ? await r.text() : null; }
+    catch (e) { return null; }
+  };
+  const first = await grab();
+  const started = Date.now();
+  setInterval(async () => {
+    const locked = !(window.voiceUnlocked && window.voiceUnlocked());
+    if (locked && Date.now() - started > CONFIG.reloadHours * 3600 * 1000) return location.reload();
+    const now = await grab();
+    if (first && now && now !== first) location.reload();
+  }, 30 * 60 * 1000);
+})();
 </script>
 </body>
 </html>
