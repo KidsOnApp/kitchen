@@ -76,6 +76,10 @@
 "country": "US",
 "jazz": false
 },
+"colour haze": {
+"country": "DE",
+"jazz": false
+},
 "da captain trips": {
 "country": "IT",
 "jazz": false
@@ -420,6 +424,14 @@
 "country": "US",
 "jazz": false
 },
+"satantango": {
+"country": "IT",
+"jazz": false
+},
+"savana funk": {
+"country": "IT",
+"jazz": false
+},
 "shandon": {
 "country": "IT",
 "jazz": false
@@ -474,6 +486,10 @@
 },
 "the last vinci": {
 "country": "",
+"jazz": false
+},
+"the zen circus": {
+"country": "IT",
 "jazz": false
 },
 "tmrw talk": {
