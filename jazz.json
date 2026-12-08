@@ -1,20 +1,25 @@
 {
- "updated": "2026-12-07T15:10:16+00:00",
+ "updated": "2026-12-08T15:28:32+00:00",
  "items": [
+  {
+   "src": "JazzTimes",
+   "title": "Globe Unity 60, from FMP-Publishing, a Definitive History of the Globe Unity Orchestra",
+   "date": "2026-12-08T13:24:59+00:00"
+  },
+  {
+   "src": "JazzTimes",
+   "title": "Avant-garde Composer and Performance Artist La Monte Young Dies at 91",
+   "date": "2026-12-08T00:42:17+00:00"
+  },
+  {
+   "src": "Guardian Jazz",
+   "title": "La Monte Young obituary",
+   "date": "2026-12-07T16:51:02+00:00"
+  },
   {
    "src": "JazzTimes",
    "title": "After Midnight, Nat King Cole’s Mid-’50s Masterpiece, Gets Tone Poet Vinyl Treatment",
    "date": "2026-12-07T15:08:36+00:00"
-  },
-  {
-   "src": "JazzTimes",
-   "title": "The Winter of Our Content: Saxophone Legend Paul Winter Loves a Good Solstice",
-   "date": "2026-12-06T14:49:23+00:00"
-  },
-  {
-   "src": "JazzTimes",
-   "title": "Drummer Kayvon Gordon’s Jazz Journey: From Detroit to New York to the World",
-   "date": "2026-12-05T16:01:06+00:00"
   },
   {
    "src": "Guardian Jazz",
@@ -25,11 +30,6 @@
    "src": "Guardian Jazz",
    "title": "The month’s best jazz album: Mongolia finds its first great jazz piano star in Shuteen Erdenebaatar",
    "date": "2026-12-04T09:00:40+00:00"
-  },
-  {
-   "src": "Guardian Jazz",
-   "title": "Michael Giles obituary",
-   "date": "2026-12-02T17:09:26+00:00"
   }
  ]
 }

@@ -8,12 +8,20 @@
 "country": "",
 "jazz": false
 },
+"abba dream": {
+"country": "",
+"jazz": false
+},
 "alifer": {
 "country": "",
 "jazz": false
 },
 "amarcord": {
 "country": "DE",
+"jazz": false
+},
+"amari": {
+"country": "IT",
 "jazz": false
 },
 "anna oxa": {
@@ -45,6 +53,10 @@
 "jazz": false
 },
 "bono / burattini": {
+"country": "IT",
+"jazz": false
+},
+"cara calma": {
 "country": "IT",
 "jazz": false
 },
@@ -128,8 +140,16 @@
 "country": "IT",
 "jazz": false
 },
+"fantasm": {
+"country": "",
+"jazz": false
+},
 "fjaak": {
 "country": "",
+"jazz": false
+},
+"fleshgod apocalypse": {
+"country": "IT",
 "jazz": false
 },
 "flotsam and jetsam": {
@@ -222,6 +242,10 @@
 },
 "irbis 37": {
 "country": "",
+"jazz": false
+},
+"isaiah rashad": {
+"country": "US",
 "jazz": false
 },
 "jesse the faccio": {
@@ -328,6 +352,10 @@
 "country": "IT",
 "jazz": false
 },
+"melancholia": {
+"country": "IT",
+"jazz": false
+},
 "michele bravi": {
 "country": "IT",
 "jazz": false
@@ -377,6 +405,10 @@
 "jazz": false
 },
 "nomadi": {
+"country": "IT",
+"jazz": false
+},
+"onemic": {
 "country": "IT",
 "jazz": false
 },
@@ -466,6 +498,10 @@
 },
 "spartiti (max collini + jukka reverberi)": {
 "country": "",
+"jazz": false
+},
+"statuto": {
+"country": "IT",
 "jazz": false
 },
 "suicide commando": {
