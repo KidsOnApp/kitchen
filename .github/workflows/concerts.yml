@@ -22,7 +22,9 @@ jobs:
         run: python tools/jazznews.py
         continue-on-error: true
       - name: dawn and sunset announcements
-        run: pip install --quiet edge-tts && python tools/announce.py
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install --quiet edge-tts && python tools/announce.py
         continue-on-error: true
       - name: photos
         run: python tools/photos.py

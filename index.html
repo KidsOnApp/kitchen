@@ -234,11 +234,15 @@ const CONFIG = {
   // To preview an effect add ?fx=rain (or snow, storm, fog, cloudy, clear, night, drizzle) to the address.
   weatherFx: true,
   // Spoken dawn and sunset, like a quiet radio announcement (recordings made every night in audio/).
-  // To try it now add ?annuncio=alba or ?annuncio=tramonto to the address.
+  // To try it now add ?annuncio=alba, ?annuncio=tramonto or ?annuncio=ora9 (any hour) to the address.
   announce: true,
   announceVolume: 0.35,           // 0..1, kept low on purpose
   announceFrom: "07:00",          // never before this time (summer dawns are early)
   announceUntil: "22:00",         // nor after this one
+  // The hour, every full hour from 06:00 to midnight (same voice, same chime)
+  announceHours: true,
+  hoursFrom: 6,                   // first hour announced
+  hoursUntil: 24,                 // last one: 24 = midnight
   fxFps: 30                       // lower it (e.g. 20) if the TV stutters
 };
 /* ===================================================================== */
@@ -899,29 +903,6 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
     if (p0 && p0.then) p0.then(setUnlocked).catch(() => {});
   } catch (e) { /* stays locked */ }
 
-  // two soft bell notes, like a radio station ident
-  function chime() {
-    unlock();
-    if (!ac) return 0;
-    const v = CONFIG.announceVolume * 0.25;
-    const t0 = ac.currentTime + 0.05;
-    const lp = ac.createBiquadFilter();
-    lp.type = "lowpass"; lp.frequency.value = 2200; lp.connect(ac.destination);
-    [[784, 0], [523.25, 0.55]].forEach(([f, dt]) => {
-      [1, 2.01].forEach((mult, k) => {
-        const o = ac.createOscillator(), g = ac.createGain();
-        o.type = "sine"; o.frequency.value = f * mult;
-        const peak = k ? v * 0.18 : v;
-        g.gain.setValueAtTime(0, t0 + dt);
-        g.gain.linearRampToValueAtTime(peak, t0 + dt + 0.03);
-        g.gain.exponentialRampToValueAtTime(0.0001, t0 + dt + 1.8);
-        o.connect(g); g.connect(lp);
-        o.start(t0 + dt); o.stop(t0 + dt + 1.9);
-      });
-    });
-    return 2000;
-  }
-
   function play(which) {
     if (!unlocked) {
       pending = which;
@@ -930,22 +911,17 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
     }
     const a = voice;
     a.pause();
-    a.src = `audio/${which}.mp3?d=${info ? info.date : Date.now()}`;
-    a.volume = 0;
+    // the chime is already inside the mp3 (made by the nightly job): live chimes stuttered on the TV
+    a.src = `audio/${which}.mp3?d=${which.startsWith("ore/") ? "h1" : (info ? info.date : Date.now())}`;
+    a.volume = CONFIG.announceVolume;
     a.onerror = () => say("file audio non caricato (" + (a.error ? a.error.code : "?") + ")");
-    const wait = chime();
-    say(`campanella (audio ${ac ? ac.state : "assente"})…`);
-    setTimeout(() => {
-      a.play().then(() => {
-        say(`sto parlando: ${which}`);
-        a.onended = () => say(`finito (${which}) — tutto ok`);
-        let v = 0;                                   // gentle fade-in
-        const f = setInterval(() => { v = Math.min(CONFIG.announceVolume, v + 0.03); a.volume = v; if (v >= CONFIG.announceVolume) clearInterval(f); }, 60);
-      }).catch(e => {
-        pending = which;                             // played as soon as a key is pressed
-        say(`audio bloccato dal browser (${e.name}): premi OK sul telecomando`);
-      });
-    }, wait);
+    a.play().then(() => {
+      say(`sto parlando: ${which}`);
+      a.onended = () => say(`finito (${which}) — tutto ok`);
+    }).catch(e => {
+      pending = which;                               // played as soon as a key is pressed
+      say(`audio bloccato dal browser (${e.name}): premi OK sul telecomando`);
+    });
   }
 
   async function loadInfo() {
@@ -956,10 +932,11 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
   }
 
   function check() {
-    if (!info || info.date !== todayKey()) return;   // only today's recordings, with today's times
     const now = minutesNow();
+    const sun = (info && info.date === todayKey()) ? [["alba", info.sunrise], ["tramonto", info.sunset]] : [];
+    // dawn and sunset (only today's recordings, with today's times)
     const from = hm(CONFIG.announceFrom), until = hm(CONFIG.announceUntil);
-    [["alba", info.sunrise], ["tramonto", info.sunset]].forEach(([which, when]) => {
+    sun.forEach(([which, when]) => {
       const m = toMin(when);
       const key = todayKey() + which;
       if (!played[key] && now >= m && now < m + 5 && now >= from && now <= until) {
@@ -967,13 +944,24 @@ if (CONFIG.randomPhotos || CONFIG.photos.length) {
         play(which);
       }
     });
+    // the full hour; skipped when dawn or sunset falls within 3 minutes of it
+    if (!CONFIG.announceHours) return;
+    const h = Math.floor(now / 60), m = now % 60;
+    const hh = h === 0 ? 24 : h;
+    if (m > 1 || hh < CONFIG.hoursFrom || hh > CONFIG.hoursUntil) return;
+    const key = todayKey() + "h" + h;
+    if (played[key]) return;
+    played[key] = true;
+    if (sun.some(([, when]) => Math.abs(toMin(when) - h * 60) <= 3)) return;
+    play(`ore/${String(h).padStart(2, "0")}`);
   }
 
   if (test) say("in attesa…");
   loadInfo().then(() => {
     if (test) {
       say(info ? `registrazioni del ${info.date}, parto tra 3 secondi` : "announce.json non trovato");
-      setTimeout(() => play(test === "tramonto" ? "tramonto" : "alba"), 3000);
+      const w = /^ora(\d+)$/.exec(test);           // ?annuncio=ora9 plays "sono le ore nove"
+      setTimeout(() => play(w ? `ore/${String(Number(w[1]) % 24).padStart(2, "0")}` : (test === "tramonto" ? "tramonto" : "alba")), 3000);
     }
   });
   setInterval(loadInfo, 3 * 3600 * 1000);
