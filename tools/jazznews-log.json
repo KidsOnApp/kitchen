@@ -1,6 +1,12 @@
 [
  {
   "feed": "JazzTimes",
+  "title": "Matthew Shipp and William Parker Duo: On Record and Onstage at Roulette",
+  "date": "2026-12-09T15:37:40+00:00",
+  "dropped": null
+ },
+ {
+  "feed": "JazzTimes",
   "title": "Globe Unity 60, from FMP-Publishing, a Definitive History of the Globe Unity Orchestra",
   "date": "2026-12-08T13:24:59+00:00",
   "dropped": null
@@ -15,7 +21,7 @@
   "feed": "JazzTimes",
   "title": "After Midnight, Nat King Cole’s Mid-’50s Masterpiece, Gets Tone Poet Vinyl Treatment",
   "date": "2026-12-07T15:08:36+00:00",
-  "dropped": null
+  "dropped": "feed quota"
  },
  {
   "feed": "JazzTimes",
@@ -33,7 +39,7 @@
   "feed": "JazzTimes",
   "title": "LIVESTREAM: Tenor Saxophonist Eric Alexander Marks the Release of Fifth Quadrant",
   "date": "2026-12-04T16:17:16+00:00",
-  "dropped": "feed quota"
+  "dropped": "old (5 days)"
  },
  {
   "feed": "JazzTimes",
@@ -52,12 +58,6 @@
   "title": "Drocan Conjures Multiple Musical Universes with New Album Posterbook",
   "date": "2026-11-30T16:47:39+00:00",
   "dropped": "old (9 days)"
- },
- {
-  "feed": "JazzTimes",
-  "title": "The Want of John Corbett’s Want List: Novel and Soundtrack",
-  "date": "2026-11-29T21:58:34+00:00",
-  "dropped": "old (10 days)"
  },
  {
   "feed": "Guardian Jazz",
