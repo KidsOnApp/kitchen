@@ -136,6 +136,10 @@
 "country": "US",
 "jazz": false
 },
+"eva bloo": {
+"country": "",
+"jazz": false
+},
 "fabio concato": {
 "country": "IT",
 "jazz": false
@@ -358,6 +362,10 @@
 },
 "michele bravi": {
 "country": "IT",
+"jazz": false
+},
+"milanosport": {
+"country": "",
 "jazz": false
 },
 "modena city ramblers": {
