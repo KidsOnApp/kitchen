@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-11T20:47:24+00:00",
+ "updated": "2026-12-12T19:35:09+00:00",
  "items": [
+  {
+   "src": "JazzTimes",
+   "title": "No Snakes in Here, Kenny Garrett!",
+   "date": "2026-12-12T01:11:48+00:00"
+  },
   {
    "src": "JazzTimes",
    "title": "The Transformation and Return of Senegal’s Orchestra Baobab",
@@ -10,16 +15,6 @@
    "src": "JazzTimes",
    "title": "William Parker and Matthew Shipp Duo: On Record and Onstage at Roulette",
    "date": "2026-12-09T15:37:40+00:00"
-  },
-  {
-   "src": "JazzTimes",
-   "title": "Globe Unity 60, from FMP-Publishing, a Definitive History of the Globe Unity Orchestra",
-   "date": "2026-12-08T13:24:59+00:00"
-  },
-  {
-   "src": "Guardian Jazz",
-   "title": "La Monte Young obituary",
-   "date": "2026-12-07T16:51:02+00:00"
   }
  ]
 }

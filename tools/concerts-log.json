@@ -1,5 +1,5 @@
 {
- "run": "2026-12-11T20:47:17+00:00",
+ "run": "2026-12-12T19:34:53+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -49,7 +49,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin/genre/jazz",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin/genre/jazz",
-   "events": 1
+   "events": 2
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin/2026/genre/jazz",
@@ -59,7 +59,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin/2027/genre/jazz",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin/2027/genre/jazz",
-   "events": 1
+   "events": 2
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin",
@@ -79,7 +79,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
-   "events": 5
+   "events": 3
   }
  ],
  "dropped": [
