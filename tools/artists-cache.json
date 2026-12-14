@@ -56,6 +56,14 @@
 "country": "",
 "jazz": false
 },
+"birthh": {
+"country": "",
+"jazz": false
+},
+"bonetti": {
+"country": "",
+"jazz": false
+},
 "bono": {
 "country": "IE",
 "jazz": false
@@ -190,6 +198,10 @@
 },
 "föllakzoid": {
 "country": "CL",
+"jazz": false
+},
+"galapaghost": {
+"country": "US",
 "jazz": false
 },
 "gautier capuçon": {
@@ -474,6 +486,10 @@
 },
 "rareș": {
 "country": "IT",
+"jazz": false
+},
+"red mic": {
+"country": "",
 "jazz": false
 },
 "ricche le mura": {
