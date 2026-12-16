@@ -12,6 +12,14 @@
 "country": "",
 "jazz": false
 },
+"adri": {
+"country": "CA",
+"jazz": false
+},
+"aespa": {
+"country": "KR",
+"jazz": false
+},
 "alifer": {
 "country": "",
 "jazz": false
@@ -30,6 +38,10 @@
 },
 "anna oxa": {
 "country": "IT",
+"jazz": false
+},
+"apple sauce": {
+"country": "",
 "jazz": false
 },
 "ayra starr": {
@@ -52,6 +64,10 @@
 "country": "GB",
 "jazz": false
 },
+"bezoar it": {
+"country": "",
+"jazz": false
+},
 "bimbobell": {
 "country": "",
 "jazz": false
@@ -70,6 +86,14 @@
 },
 "bono / burattini": {
 "country": "IT",
+"jazz": false
+},
+"bouganville": {
+"country": "",
+"jazz": false
+},
+"bryan adams": {
+"country": "CA",
 "jazz": false
 },
 "bullet for my valentine": {
@@ -112,12 +136,20 @@
 "country": "DE",
 "jazz": false
 },
+"comete": {
+"country": "",
+"jazz": false
+},
 "da captain trips": {
 "country": "IT",
 "jazz": false
 },
 "dan byrne": {
 "country": "GB",
+"jazz": false
+},
+"davide shorty": {
+"country": "IT",
 "jazz": false
 },
 "davide van de sfroos": {
@@ -304,6 +336,10 @@
 "country": "",
 "jazz": false
 },
+"kyle alessandro": {
+"country": "NO",
+"jazz": false
+},
 "la fossa delle marianne": {
 "country": "",
 "jazz": false
@@ -377,6 +413,10 @@
 "jazz": false
 },
 "massimo ranieri": {
+"country": "IT",
+"jazz": false
+},
+"master boot record": {
 "country": "IT",
 "jazz": false
 },
@@ -464,6 +504,14 @@
 "country": "IT",
 "jazz": false
 },
+"ouphrontis": {
+"country": "IT",
+"jazz": false
+},
+"painted vein": {
+"country": "",
+"jazz": false
+},
 "pauli pocket": {
 "country": "",
 "jazz": false
@@ -492,6 +540,10 @@
 "country": "",
 "jazz": false
 },
+"rhapsody of fire": {
+"country": "IT",
+"jazz": false
+},
 "ricche le mura": {
 "country": "IT",
 "jazz": false
@@ -502,6 +554,10 @@
 },
 "rosa": {
 "country": "",
+"jazz": false
+},
+"rosario miraggio": {
+"country": "IT",
 "jazz": false
 },
 "rumatera": {
@@ -525,6 +581,10 @@
 "jazz": false
 },
 "savana funk": {
+"country": "IT",
+"jazz": false
+},
+"sfera ebbasta": {
 "country": "IT",
 "jazz": false
 },
