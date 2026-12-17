@@ -215,7 +215,7 @@ const CONFIG = {
   // maxAgeHours = older items are dropped; max = how many items to keep from that feed.
   newsFeeds: [
     { name: "ANSA",             group: "news", maxAgeHours: 12,  max: 15, url: "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml" },
-    { name: "MarketWatch",      group: "news", maxAgeHours: 12,  max: 4,  url: "https://feeds.marketwatch.com/marketwatch/bulletins" },
+    { name: "ANSA Economia",    group: "news", maxAgeHours: 12,  max: 5,  url: "https://www.ansa.it/sito/notizie/economia/economia_rss.xml" },
   ],
   // Jazz headlines: chosen every night by the GitHub job (tools/jazznews.py) from JazzTimes and
   // Guardian Jazz — last 5 days only, no gig listings or announcements, at most 6.
@@ -524,6 +524,14 @@ async function loadNews() {
   }
   const byDate = (a, b) => (b.date || 0) - (a.date || 0);
   groups.news.sort(byDate);
+  // the same story can come from two feeds (Ultima Ora and Economia): keep it once
+  const seenTitles = new Set();
+  groups.news = groups.news.filter(n => {
+    const k = n.title.toLowerCase().replace(/[^a-z0-9àèéìòù]+/g, " ").trim();
+    if (seenTitles.has(k)) return false;
+    seenTitles.add(k);
+    return true;
+  });
   groups.jazz.sort(byDate);
   // headlines newest first, with a jazz item every few headlines
   const all = [];
