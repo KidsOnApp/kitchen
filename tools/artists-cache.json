@@ -204,6 +204,10 @@
 "country": "FR",
 "jazz": false
 },
+"fake names": {
+"country": "",
+"jazz": false
+},
 "fantasm": {
 "country": "",
 "jazz": false
@@ -476,6 +480,10 @@
 "country": "US",
 "jazz": false
 },
+"neri per caso": {
+"country": "IT",
+"jazz": false
+},
 "new candys": {
 "country": "IT",
 "jazz": false
@@ -604,6 +612,10 @@
 "country": "IT",
 "jazz": false
 },
+"show me the body": {
+"country": "",
+"jazz": false
+},
 "siba": {
 "country": "BR",
 "jazz": false
@@ -678,6 +690,10 @@
 },
 "týr": {
 "country": "FO",
+"jazz": false
+},
+"u.d.o.": {
+"country": "DE",
 "jazz": false
 },
 "ulan bator": {
