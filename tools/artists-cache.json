@@ -132,6 +132,10 @@
 "country": "US",
 "jazz": false
 },
+"clauscalmo": {
+"country": "IT",
+"jazz": false
+},
 "colour haze": {
 "country": "DE",
 "jazz": false
@@ -324,8 +328,20 @@
 "country": "",
 "jazz": false
 },
+"jesse welles": {
+"country": "US",
+"jazz": false
+},
 "john grant": {
 "country": "US",
+"jazz": false
+},
+"kaitlyn aurelia smith": {
+"country": "US",
+"jazz": false
+},
+"kangding ray": {
+"country": "",
 "jazz": false
 },
 "kayhan kalhor": {
@@ -506,6 +522,14 @@
 },
 "nothing but thieves": {
 "country": "GB",
+"jazz": false
+},
+"obscura": {
+"country": "DE",
+"jazz": false
+},
+"one step closer": {
+"country": "",
 "jazz": false
 },
 "onemic": {

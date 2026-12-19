@@ -1,6 +1,12 @@
 [
  {
   "feed": "JazzTimes",
+  "title": "Orchestra Orkest Orquesta: The Year in Oversized Ensembles",
+  "date": "2026-12-18T23:47:55+00:00",
+  "dropped": null
+ },
+ {
+  "feed": "JazzTimes",
   "title": "Anna Butterss, John Raymond and Ben Lumsdaine Dig Basketball and Being Beginningless",
   "date": "2026-12-18T00:32:02+00:00",
   "dropped": null
@@ -15,7 +21,7 @@
   "feed": "JazzTimes",
   "title": "Don Was and the Blue Notes: Reflections on the Record Label, and the Pan-Detroit Ensemble’s Blues for Allah ’26",
   "date": "2026-12-15T18:18:04+00:00",
-  "dropped": null
+  "dropped": "feed quota"
  },
  {
   "feed": "JazzTimes",
@@ -27,156 +33,150 @@
   "feed": "JazzTimes",
   "title": "The Westerlies & Vuyo Sotashe Take Maria Schneider’s Winter Morning Walks to New York",
   "date": "2026-12-14T02:33:46+00:00",
-  "dropped": "feed quota"
+  "dropped": "old (5 days)"
  },
  {
   "feed": "JazzTimes",
   "title": "Late Trumpeter Marcus Belgrave on the Marquee with Acclaimed New Documentary",
   "date": "2026-12-13T03:42:42+00:00",
-  "dropped": "old (5 days)"
+  "dropped": "old (6 days)"
  },
  {
   "feed": "JazzTimes",
   "title": "No Snakes in Here, Kenny Garrett!",
   "date": "2026-12-12T01:11:48+00:00",
-  "dropped": "old (6 days)"
+  "dropped": "old (7 days)"
  },
  {
   "feed": "JazzTimes",
   "title": "The Transformation and Return of Senegal’s Orchestra Baobab",
   "date": "2026-12-10T23:07:24+00:00",
-  "dropped": "old (7 days)"
+  "dropped": "old (8 days)"
  },
  {
   "feed": "JazzTimes",
   "title": "William Parker and Matthew Shipp Duo: On Record and Onstage at Roulette",
   "date": "2026-12-09T15:37:40+00:00",
-  "dropped": "old (9 days)"
- },
- {
-  "feed": "JazzTimes",
-  "title": "Globe Unity 60, from FMP-Publishing, a Definitive History of the Globe Unity Orchestra",
-  "date": "2026-12-08T13:24:59+00:00",
   "dropped": "old (10 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "La Monte Young obituary",
   "date": "2026-12-07T16:51:02+00:00",
-  "dropped": "old (11 days)"
+  "dropped": "old (12 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
   "date": "2026-12-05T02:04:44+00:00",
-  "dropped": "old (13 days)"
+  "dropped": "old (14 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "The month’s best jazz album: Mongolia finds its first great jazz piano star in Shuteen Erdenebaatar",
   "date": "2026-12-04T09:00:40+00:00",
-  "dropped": "old (14 days)"
+  "dropped": "old (15 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Michael Giles obituary",
   "date": "2026-12-02T17:09:26+00:00",
-  "dropped": "old (16 days)"
+  "dropped": "old (17 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "‘Exposed and bare as bones’: Brittany Howard on Nina Simone’s best performance",
   "date": "2026-12-01T10:00:21+00:00",
-  "dropped": "old (17 days)"
+  "dropped": "old (18 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
   "date": "2026-11-29T10:00:06+00:00",
-  "dropped": "old (19 days)"
+  "dropped": "old (20 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "United Strings of Europe review – they’re the intersection in a Venn diagram of chamber music, string orchestra and jazz",
   "date": "2026-11-23T15:17:09+00:00",
-  "dropped": "old (25 days)"
+  "dropped": "old (26 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "From Hendrix to Bowie: the trippiest music concert posters – in pictures",
   "date": "2026-11-10T12:00:52+00:00",
-  "dropped": "old (38 days)"
+  "dropped": "old (39 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Enrico Rava Fearless Five with Joe Lovano: Corners review | John Fordham's jazz album of the month",
   "date": "2026-11-06T09:30:48+00:00",
-  "dropped": "old (42 days)"
+  "dropped": "old (43 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Barbara Jay obituary",
   "date": "2026-10-22T19:32:14+00:00",
-  "dropped": "old (57 days)"
+  "dropped": "old (58 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Branford Marsalis Quartet and Dianne Reeves: Dedicated to You review – eloquent Coltrane tribute",
   "date": "2026-10-09T08:30:43+00:00",
-  "dropped": "old (70 days)"
+  "dropped": "old (71 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "‘I can’t listen to Pink Floyd - I find their music dreary’: Elvis Costello’s honest playlist",
   "date": "2026-10-04T08:00:22+00:00",
-  "dropped": "old (75 days)"
+  "dropped": "old (76 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Meshell Ndegeocello: Synonym review – vivid all-star reinventions of everyone from Bob Dylan to Ja Rule",
   "date": "2026-10-01T11:00:50+00:00",
-  "dropped": "old (78 days)"
+  "dropped": "old (79 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Arts Council England doesn’t need ‘swagger’, it needs reform | Letter",
   "date": "2026-09-25T16:34:28+00:00",
-  "dropped": "old (84 days)"
+  "dropped": "old (85 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Billie Holiday’s hit was the fruit of another | Brief letters",
   "date": "2026-09-25T16:26:20+00:00",
-  "dropped": "old (84 days)"
+  "dropped": "old (85 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "It’s going to be a blast: why 100 tubas are heading for a garden in Haddington",
   "date": "2026-09-17T11:12:36+00:00",
-  "dropped": "old (92 days)"
+  "dropped": "old (93 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Cassandra Wilson obituary",
   "date": "2026-09-16T16:15:51+00:00",
-  "dropped": "old (93 days)"
+  "dropped": "old (94 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Elkie Brooks looks back: ‘Before I went on stage I used to drink Guinness and a few shots of brandy’",
   "date": "2026-09-13T13:00:06+00:00",
-  "dropped": "old (96 days)"
+  "dropped": "old (97 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "Gretchen Parlato: The Wise Ones review | John Fordham's jazz album of the month",
   "date": "2026-09-11T08:00:04+00:00",
-  "dropped": "old (98 days)"
+  "dropped": "old (99 days)"
  },
  {
   "feed": "Guardian Jazz",
   "title": "100 years after John Coltrane’s birth, secret tapes are emerging. What can they tell us about jazz’s great rulebreaker?",
   "date": "2026-09-11T07:00:03+00:00",
-  "dropped": "old (98 days)"
+  "dropped": "old (99 days)"
  }
 ]
