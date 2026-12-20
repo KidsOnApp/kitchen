@@ -168,6 +168,10 @@
 "country": "NL",
 "jazz": false
 },
+"editors": {
+"country": "",
+"jazz": false
+},
 "ego": {
 "country": "",
 "jazz": false
@@ -233,6 +237,10 @@
 "jazz": false
 },
 "francesco taskayali": {
+"country": "IT",
+"jazz": false
+},
+"franco ricciardi": {
 "country": "IT",
 "jazz": false
 },
@@ -458,6 +466,10 @@
 },
 "melancholia": {
 "country": "IT",
+"jazz": false
+},
+"meltt": {
+"country": "",
 "jazz": false
 },
 "michele bravi": {
