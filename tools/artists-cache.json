@@ -180,6 +180,10 @@
 "country": "",
 "jazz": false
 },
+"elio e le storie tese": {
+"country": "IT",
+"jazz": false
+},
 "enrico gabrielli": {
 "country": "",
 "jazz": false
@@ -524,6 +528,10 @@
 "country": "GB",
 "jazz": false
 },
+"nocturnal depression": {
+"country": "FR",
+"jazz": false
+},
 "noemi": {
 "country": "IT",
 "jazz": false
@@ -574,6 +582,10 @@
 },
 "pole": {
 "country": "DE",
+"jazz": false
+},
+"pufuleti": {
+"country": "IT",
 "jazz": false
 },
 "rareș": {
@@ -664,6 +676,10 @@
 "country": "IT",
 "jazz": false
 },
+"skyjoggers": {
+"country": "",
+"jazz": false
+},
 "sonohra": {
 "country": "IT",
 "jazz": true
@@ -746,6 +762,10 @@
 },
 "wesghost": {
 "country": "US",
+"jazz": false
+},
+"west side story": {
+"country": "",
 "jazz": false
 },
 "william luck": {
