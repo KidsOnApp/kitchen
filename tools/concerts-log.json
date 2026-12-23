@@ -1,5 +1,5 @@
 {
- "run": "2026-12-22T11:29:03+00:00",
+ "run": "2026-12-23T11:25:41+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -89,7 +89,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
-   "events": 11
+   "events": 14
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=5",
@@ -101,7 +101,7 @@
   "2027-01-14 Sonohra (Milano, Santeria Toscana 31)"
  ],
  "errors": [
-  "musicbrainz Nex Cassel: <HTTPError 503: 'Service Temporarily Unavailable'>"
+  "musicbrainz Toquinho: <HTTPError 503: 'Service Temporarily Unavailable'>"
  ],
  "kept": 0
 }

@@ -284,6 +284,10 @@
 "country": "",
 "jazz": false
 },
+"gilla band": {
+"country": "IE",
+"jazz": false
+},
 "giovanni lindo ferretti": {
 "country": "IT",
 "jazz": false
@@ -326,6 +330,10 @@
 },
 "il volo": {
 "country": "IT",
+"jazz": false
+},
+"imminence": {
+"country": "SE",
 "jazz": false
 },
 "intrepid": {
@@ -512,6 +520,10 @@
 "country": "",
 "jazz": false
 },
+"mystery ensemble": {
+"country": "GB",
+"jazz": false
+},
 "nabat": {
 "country": "",
 "jazz": false
@@ -533,6 +545,10 @@
 "jazz": false
 },
 "new candys": {
+"country": "IT",
+"jazz": false
+},
+"nex cassel": {
 "country": "IT",
 "jazz": false
 },
@@ -601,6 +617,10 @@
 "jazz": false
 },
 "pufuleti": {
+"country": "IT",
+"jazz": false
+},
+"queenmania": {
 "country": "IT",
 "jazz": false
 },
@@ -789,6 +809,10 @@
 "jazz": false
 },
 "william luck": {
+"country": "",
+"jazz": false
+},
+"yendry": {
 "country": "",
 "jazz": false
 },
