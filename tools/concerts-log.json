@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T11:25:57+00:00",
+ "run": "2026-12-25T11:28:51+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -89,7 +89,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
-   "events": 15
+   "events": 16
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=5",
@@ -100,12 +100,6 @@
  "dropped": [
   "2027-01-14 Sonohra (Milano, Santeria Toscana 31)"
  ],
- "errors": [
-  "musicbrainz TinkerToyz: URLError(OSError(101, 'Network is unreachable'))",
-  "musicbrainz Toquinho: <HTTPError 503: 'Service Temporarily Unavailable'>",
-  "musicbrainz Jared James Nichols: <HTTPError 503: 'Service Temporarily Unavailable'>",
-  "musicbrainz Noah Gundersen: <HTTPError 503: 'Service Temporarily Unavailable'>",
-  "musicbrainz Nervi: <HTTPError 503: 'Service Temporarily Unavailable'>"
- ],
+ "errors": [],
  "kept": 0
 }
