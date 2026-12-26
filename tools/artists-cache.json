@@ -8,6 +8,10 @@
 "country": "",
 "jazz": false
 },
+"a.a. williams": {
+"country": "GB",
+"jazz": false
+},
 "abba dream": {
 "country": "",
 "jazz": false
@@ -362,6 +366,10 @@
 },
 "isaiah rashad": {
 "country": "US",
+"jazz": false
+},
+"ismael serrano": {
+"country": "ES",
 "jazz": false
 },
 "jared james nichols": {
@@ -790,6 +798,14 @@
 },
 "the last vinci": {
 "country": "",
+"jazz": false
+},
+"the ocean": {
+"country": "DE",
+"jazz": false
+},
+"the ugly": {
+"country": "CA",
 "jazz": false
 },
 "the zen circus": {
