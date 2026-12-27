@@ -1,5 +1,5 @@
 {
- "run": "2026-12-26T10:56:40+00:00",
+ "run": "2026-12-27T11:07:17+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -89,7 +89,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
-   "events": 14
+   "events": 13
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=5",
@@ -98,10 +98,15 @@
   }
  ],
  "dropped": [
-  "2027-01-14 Sonohra (Milano, Santeria Toscana 31)"
+  "2027-01-14 Sonohra (Milano, Santeria Toscana 31)",
+  "2027-02-10 Sergio Caputo (Torino, Teatro Colosseo)"
  ],
  "errors": [
-  "musicbrainz Ugly (UK): <HTTPError 503: 'Service Temporarily Unavailable'>"
+  "musicbrainz Ugly (UK): <HTTPError 503: 'Service Temporarily Unavailable'>",
+  "musicbrainz The Royston Club: <HTTPError 503: 'Service Temporarily Unavailable'>",
+  "musicbrainz Margherita Vicario: <HTTPError 503: 'Service Temporarily Unavailable'>",
+  "musicbrainz Roberto Angelini: <HTTPError 503: 'Service Temporarily Unavailable'>",
+  "musicbrainz Kelly Moran: <HTTPError 503: 'Service Temporarily Unavailable'>"
  ],
  "kept": 0
 }
