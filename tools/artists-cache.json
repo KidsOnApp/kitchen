@@ -288,6 +288,10 @@
 "country": "US",
 "jazz": false
 },
+"ghinzu": {
+"country": "BE",
+"jazz": false
+},
 "ghostface killah": {
 "country": "US",
 "jazz": false
@@ -321,6 +325,10 @@
 "jazz": false
 },
 "hubris. (ch)": {
+"country": "",
+"jazz": false
+},
+"hudson freeman": {
 "country": "",
 "jazz": false
 },
@@ -418,6 +426,10 @@
 },
 "la fossa delle marianne": {
 "country": "",
+"jazz": false
+},
+"laibach": {
+"country": "SI",
 "jazz": false
 },
 "lair": {
@@ -680,6 +692,10 @@
 "country": "",
 "jazz": false
 },
+"roberto angelini": {
+"country": "IT",
+"jazz": false
+},
 "rosa": {
 "country": "",
 "jazz": false
@@ -846,6 +862,10 @@
 },
 "ulan bator": {
 "country": "",
+"jazz": false
+},
+"unpeople": {
+"country": "GB",
 "jazz": false
 },
 "viscera": {
