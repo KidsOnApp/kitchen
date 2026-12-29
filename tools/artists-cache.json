@@ -44,6 +44,10 @@
 "country": "IT",
 "jazz": false
 },
+"amble": {
+"country": "IE",
+"jazz": false
+},
 "ana lua caiano": {
 "country": "",
 "jazz": false
@@ -126,6 +130,10 @@
 },
 "cesare cremonini": {
 "country": "IT",
+"jazz": false
+},
+"charlotte wessels": {
+"country": "NL",
 "jazz": false
 },
 "chassol": {
@@ -412,6 +420,10 @@
 "country": "IR",
 "jazz": false
 },
+"kelly moran": {
+"country": "",
+"jazz": false
+},
 "kid kapichi": {
 "country": "",
 "jazz": false
@@ -496,6 +508,10 @@
 "country": "IT",
 "jazz": false
 },
+"margherita vicario": {
+"country": "IT",
+"jazz": false
+},
 "mario biondi": {
 "country": "IT",
 "jazz": false
@@ -506,6 +522,10 @@
 },
 "master boot record": {
 "country": "IT",
+"jazz": false
+},
+"maségo": {
+"country": "",
 "jazz": false
 },
 "matrioska": {
@@ -624,6 +644,10 @@
 "country": "DE",
 "jazz": false
 },
+"omar souleyman": {
+"country": "",
+"jazz": false
+},
 "one step closer": {
 "country": "",
 "jazz": false
@@ -644,6 +668,10 @@
 "country": "",
 "jazz": false
 },
+"perceval": {
+"country": "FR",
+"jazz": false
+},
 "philippe jaroussky": {
 "country": "FR",
 "jazz": false
@@ -661,6 +689,10 @@
 "jazz": false
 },
 "pufuleti": {
+"country": "IT",
+"jazz": false
+},
+"putridity": {
 "country": "IT",
 "jazz": false
 },
@@ -788,6 +820,10 @@
 "country": "",
 "jazz": false
 },
+"spite": {
+"country": "",
+"jazz": false
+},
 "statuto": {
 "country": "IT",
 "jazz": false
@@ -824,6 +860,10 @@
 "country": "DE",
 "jazz": false
 },
+"the royston club": {
+"country": "",
+"jazz": false
+},
 "the ugly": {
 "country": "CA",
 "jazz": false
@@ -838,6 +878,10 @@
 },
 "tmrw talk": {
 "country": "",
+"jazz": false
+},
+"tonino carotone": {
+"country": "ES",
 "jazz": false
 },
 "tonique & man": {
@@ -858,6 +902,10 @@
 },
 "u.d.o.": {
 "country": "DE",
+"jazz": false
+},
+"ugly (uk)": {
+"country": "",
 "jazz": false
 },
 "ulan bator": {
