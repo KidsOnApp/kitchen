@@ -36,6 +36,10 @@
 "country": "",
 "jazz": false
 },
+"alteria": {
+"country": "",
+"jazz": false
+},
 "amarcord": {
 "country": "DE",
 "jazz": false
@@ -312,6 +316,10 @@
 "country": "IE",
 "jazz": false
 },
+"giobia": {
+"country": "IT",
+"jazz": false
+},
 "giovanni lindo ferretti": {
 "country": "IT",
 "jazz": false
@@ -326,6 +334,10 @@
 },
 "hercules & love affair": {
 "country": "US",
+"jazz": false
+},
+"hindarfjäll": {
+"country": "SE",
 "jazz": false
 },
 "hiver": {
@@ -914,6 +926,10 @@
 },
 "unpeople": {
 "country": "GB",
+"jazz": false
+},
+"vacca": {
+"country": "IT",
 "jazz": false
 },
 "viscera": {
