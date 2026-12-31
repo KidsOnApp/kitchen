@@ -328,6 +328,10 @@
 "country": "IT",
 "jazz": false
 },
+"gloria de oliveira": {
+"country": "",
+"jazz": false
+},
 "hans zimmer": {
 "country": "US",
 "jazz": false
@@ -420,6 +424,10 @@
 "country": "US",
 "jazz": false
 },
+"jpegmafia": {
+"country": "US",
+"jazz": false
+},
 "kaitlyn aurelia smith": {
 "country": "US",
 "jazz": false
@@ -502,6 +510,10 @@
 },
 "mamacita": {
 "country": "",
+"jazz": false
+},
+"mamud band": {
+"country": "IT",
 "jazz": false
 },
 "management_ufficiale": {
@@ -592,6 +604,10 @@
 "country": "GB",
 "jazz": false
 },
+"mémento": {
+"country": "",
+"jazz": false
+},
 "nabat": {
 "country": "",
 "jazz": false
@@ -654,6 +670,10 @@
 },
 "obscura": {
 "country": "DE",
+"jazz": false
+},
+"odetari": {
+"country": "",
 "jazz": false
 },
 "omar souleyman": {
@@ -852,6 +872,10 @@
 "country": "",
 "jazz": false
 },
+"tango buenos aires": {
+"country": "",
+"jazz": false
+},
 "tedua": {
 "country": "IT",
 "jazz": false
@@ -937,6 +961,14 @@
 "jazz": false
 },
 "voice actor": {
+"country": "",
+"jazz": false
+},
+"voices from the lake": {
+"country": "IT",
+"jazz": false
+},
+"volta (it)": {
 "country": "",
 "jazz": false
 },
