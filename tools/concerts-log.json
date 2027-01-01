@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T12:14:46+00:00",
+ "run": "2027-01-01T12:43:55+00:00",
  "pages": [
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/genre/jazz",
@@ -12,11 +12,6 @@
    "events": 0
   },
   {
-   "url": "https://www.songkick.com/metro-areas/30338-italy-milan/2026/genre/jazz",
-   "final": "https://www.songkick.com/metro-areas/30338-italy-milan/2026/genre/jazz",
-   "events": 0
-  },
-  {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/2027/genre/jazz",
    "final": "https://www.songkick.com/metro-areas/30338-italy-milan/2027/genre/jazz",
    "events": 18
@@ -24,6 +19,11 @@
   {
    "url": "https://www.songkick.com/metro-areas/30338-italy-milan/2027/genre/jazz?page=2",
    "final": "https://www.songkick.com/metro-areas/30338-italy-milan/2027/genre/jazz?page=2",
+   "events": 0
+  },
+  {
+   "url": "https://www.songkick.com/metro-areas/30338-italy-milan/2028/genre/jazz",
+   "final": "https://www.songkick.com/metro-areas/30338-italy-milan/2028/genre/jazz",
    "events": 0
   },
   {
@@ -62,14 +62,14 @@
    "events": 2
   },
   {
-   "url": "https://www.songkick.com/metro-areas/30383-italy-turin/2026/genre/jazz",
-   "final": "https://www.songkick.com/metro-areas/30383-italy-turin/2026/genre/jazz",
-   "events": 0
-  },
-  {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin/2027/genre/jazz",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin/2027/genre/jazz",
    "events": 2
+  },
+  {
+   "url": "https://www.songkick.com/metro-areas/30383-italy-turin/2028/genre/jazz",
+   "final": "https://www.songkick.com/metro-areas/30383-italy-turin/2028/genre/jazz",
+   "events": 0
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin",
@@ -89,7 +89,7 @@
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
    "final": "https://www.songkick.com/metro-areas/30383-italy-turin?page=4",
-   "events": 14
+   "events": 13
   },
   {
    "url": "https://www.songkick.com/metro-areas/30383-italy-turin?page=5",
@@ -101,9 +101,6 @@
   "2027-01-14 Sonohra (Milano, Santeria Toscana 31)",
   "2027-02-10 Sergio Caputo (Torino, Teatro Colosseo)"
  ],
- "errors": [
-  "musicbrainz Gli Ultimi: <HTTPError 503: 'Service Temporarily Unavailable'>",
-  "musicbrainz Master Peace: <HTTPError 503: 'Service Temporarily Unavailable'>"
- ],
+ "errors": [],
  "kept": 0
 }
