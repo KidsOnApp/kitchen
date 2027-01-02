@@ -1,6 +1,11 @@
 {
- "updated": "2027-01-01T12:44:33+00:00",
+ "updated": "2027-01-02T11:24:30+00:00",
  "items": [
+  {
+   "src": "Guardian Jazz",
+   "title": "If jazz isn’t your jam, don’t worry | Letter",
+   "date": "2027-01-01T16:11:52+00:00"
+  },
   {
    "src": "JazzTimes",
    "title": "Guitars of 2026: Pat Metheny, Sebastian Noelle, Brandon Seabrook Paint Landscapes with New Lineups",
@@ -15,11 +20,6 @@
    "src": "JazzTimes",
    "title": "Candice Hoyes Conjures New Worlds from Black Archives on One of the Year’s Most Powerful Jazz Vocal Albums",
    "date": "2026-12-29T14:47:47+00:00"
-  },
-  {
-   "src": "JazzTimes",
-   "title": "Top Jazz Releases of 2026, Amorosi Edition",
-   "date": "2026-12-27T16:48:00+00:00"
   }
  ]
 }
